@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon Listing Creator - 店小秘 MCP</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  background: #f5f6f8;
+  color: #222;
+}
+.container { max-width: 1120px; margin: 0 auto; padding: 24px; }
+h1 { margin: 0 0 6px; font-size: 1.8rem; }
+.subtitle { margin: 0 0 20px; color: #667085; font-size: 0.95rem; }
+.panel {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 2px rgba(16,24,40,0.04);
+}
+.panel-header { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-bottom: 12px; }
+.panel-header h2 { margin: 0; font-size: 1.05rem; }
+.help { color: #667085; font-size: 0.84rem; line-height: 1.55; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+textarea, input {
+  width: 100%;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+textarea:focus, input:focus { outline: none; border-color: #4f7cff; box-shadow: 0 0 0 3px rgba(79,124,255,0.12); }
+label { display:block; font-size:0.82rem; font-weight:600; margin-bottom:6px; }
+.hint { color:#667085; font-size:0.76rem; margin-top:5px; }
+.json-editor {
+  min-height: 420px;
+  font-family: "SF Mono", "Fira Code", Consolas, monospace;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  tab-size: 2;
+}
+.prompt-box {
+  min-height: 130px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.btn-group { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; align-items:center; }
+.btn {
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:9px 16px;
+  border:0;
+  border-radius:8px;
+  font-weight:700;
+  font-size:0.86rem;
+  cursor:pointer;
+}
+.btn:disabled { opacity:0.55; cursor:not-allowed; }
+.btn-primary { background:#4f7cff; color:#fff; }
+.btn-success { background:#0fa958; color:#fff; }
+.btn-warning { background:#e8870a; color:#fff; }
+.btn-outline { background:#fff; color:#344054; border:1px solid #d0d5dd; }
+.status { padding:10px 12px; border-radius:8px; margin-top:12px; font-size:0.84rem; display:none; white-space:pre-wrap; }
+.status.show { display:block; }
+.status.success { background:#e6f7ed; color:#0a5c2e; border:1px solid #b7e4c7; }
+.status.error { background:#ffeaea; color:#8b0000; border:1px solid #f5c6c6; }
+.status.info { background:#e8f0fe; color:#1a3a6b; border:1px solid #c4d7f2; }
+.badge { display:inline-block; padding:3px 8px; border-radius:999px; font-size:0.74rem; font-weight:700; }
+.badge-ok { background:#e6f7ed; color:#0a5c2e; }
+.badge-warn { background:#fff7e6; color:#8a4b00; }
+.badge-err { background:#ffeaea; color:#8b0000; }
+.spinner { display:inline-block; width:14px; height:14px; border:2px solid rgba(255,255,255,0.35); border-top-color:#fff; border-radius:50%; animation:spin .65s linear infinite; }
+@keyframes spin { to { transform:rotate(360deg); } }
+code { background:#f2f4f7; padding:2px 5px; border-radius:5px; }
+ul { margin-top:8px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Amazon Listing Creator</h1>
+  <p class="subtitle">Codex 生成 Listing JSON → 本项目校验 → Playwright 自动填入店小秘。项目内不再调用大模型生成 Listing。</p>
+
+  <div class="panel">
+    <div class="panel-header"><h2>给 Codex 的生成要求</h2></div>
+    <p class="help">把你的商品资料发给 Codex，让 Codex 按下面字段生成 JSON。然后粘贴到下方 JSON 编辑器。不要让本项目再调用 MiniMax / OpenAI 生成内容。</p>
+    <textarea id="prompt-box" class="prompt-box" readonly>请根据我提供的商品资料，直接生成店小秘 Amazon 上架用 Listing JSON。要求：只输出 JSON，不要 Markdown；不要编造价格、材质、认证、尺寸、重量、品牌等事实；缺失字段用空字符串或 null；bullet_points 必须是 5 条；search_terms 控制在 250 字符以内；shipping_channel 使用 FBM；condition_type 使用 new_new。字段包括：title, product_identifier, product_id_type, brand, manufacturer, sales_form, color, description, bullet_points, standard_price, quantity, condition_type, product_type, item_keywords, search_terms, shipping_channel, package_length, package_width, package_height, package_weight, image_urls。</textarea>
+    <div class="btn-group">
+      <button class="btn btn-outline" onclick="copyPrompt()">复制提示词</button>
+      <button class="btn btn-outline" onclick="loadExample()">载入示例 JSON</button>
+      <span id="copy-status"></span>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-header"><h2>Codex 生成的 Listing JSON</h2></div>
+    <div class="grid">
+      <div>
+        <label>JSON</label>
+        <textarea class="json-editor" id="json-editor" spellcheck="false"></textarea>
+        <div class="hint">可直接粘贴 Codex 输出。支持少量别名：price→standard_price、bullets→bullet_points、keywords→search_terms。</div>
+      </div>
+      <div>
+        <label>字段说明</label>
+        <div class="help">
+          <ul>
+            <li><code>title</code>：产品标题，必填，最多 200 字符。</li>
+            <li><code>brand</code> / <code>manufacturer</code>：品牌和制造商。</li>
+            <li><code>bullet_points</code>：五点描述，数组，最好正好 5 条。</li>
+            <li><code>standard_price</code>：售价，不能编造；不知道就填 null。</li>
+            <li><code>search_terms</code>：后台关键词，最多 250 字符。</li>
+            <li><code>image_urls</code>：只做参考，当前不会自动上传图片。</li>
+          </ul>
+          <p>安全暂停仍保留：产品分类、产品 ID、图片上传、最终提交都需要人工确认。</p>
+        </div>
+        <div class="btn-group">
+          <button class="btn btn-primary" onclick="validateJson()" id="btn-validate">校验 JSON</button>
+          <button class="btn btn-warning" onclick="fillDxd()" id="btn-fill">填入店小秘</button>
+          <button class="btn btn-success" onclick="continueFill()" id="btn-continue" style="display:none;">继续</button>
+          <button class="btn btn-outline" onclick="stopFill()" id="btn-stop">停止填表</button>
+        </div>
+        <div id="status" class="status"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const EXAMPLE = {{ template.example | tojson }};
+let pollTimer = null;
+let currentStep = null;
+
+const STEP_MESSAGES = {
+  category: '请在浏览器中手动选择「产品分类」：点击“选择分类” → 选择类目 → 点击“选择”确认 → 回到此页面点击「继续」。',
+  product_id: '请在浏览器中手动填写「产品ID」：选择 ID 类型 → 输入 ID 或点击“自动获取” → 回到此页面点击「继续」。',
+};
+
+function showStatus(cls, msg) {
+  const el = document.getElementById('status');
+  el.className = 'status show ' + cls;
+  el.textContent = msg;
+}
+function setLoading(btn, loading) {
+  btn.disabled = loading;
+  if (loading) {
+    btn.dataset.orig = btn.innerHTML;
+    btn.innerHTML = '<span class="spinner"></span> 处理中...';
+  } else {
+    btn.innerHTML = btn.dataset.orig || btn.innerHTML;
+  }
+}
+function loadExample() {
+  document.getElementById('json-editor').value = JSON.stringify(EXAMPLE, null, 2);
+  showStatus('info', '已载入示例。实际使用时请替换为 Codex 根据你的商品资料生成的 JSON。');
+}
+async function copyPrompt() {
+  const text = document.getElementById('prompt-box').value;
+  await navigator.clipboard.writeText(text);
+  document.getElementById('copy-status').innerHTML = '<span class="badge badge-ok">已复制</span>';
+  setTimeout(() => { document.getElementById('copy-status').innerHTML = ''; }, 1500);
+}
+function readJsonFromEditor() {
+  const raw = document.getElementById('json-editor').value.trim();
+  if (!raw) throw new Error('请先粘贴 Codex 生成的 Listing JSON');
+  return JSON.parse(raw);
+}
+async function validateJson() {
+  const btn = document.getElementById('btn-validate');
+  setLoading(btn, true);
+  try {
+    const attrs = readJsonFromEditor();
+    const r = await fetch('/api/validate', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({attributes: attrs}),
+    });
+    const j = await r.json();
+    if (j.attributes) document.getElementById('json-editor').value = JSON.stringify(j.attributes, null, 2);
+    let msg = j.ok ? 'JSON 校验通过。' : 'JSON 校验失败。';
+    if (j.errors && j.errors.length) msg += '\n\n错误：\n- ' + j.errors.join('\n- ');
+    if (j.warnings && j.warnings.length) msg += '\n\n提醒：\n- ' + j.warnings.join('\n- ');
+    showStatus(j.ok ? 'success' : 'error', msg);
+  } catch (e) {
+    showStatus('error', 'JSON 格式错误：' + e.message);
+  }
+  setLoading(btn, false);
+}
+function startPolling() {
+  if (pollTimer) clearInterval(pollTimer);
+  pollTimer = setInterval(async () => {
+    try {
+      const r = await fetch('/api/fill/status');
+      const s = await r.json();
+      if (!s.ok) return;
+      const btnCont = document.getElementById('btn-continue');
+      if (s.done) {
+        clearInterval(pollTimer);
+        btnCont.style.display = 'none';
+        showStatus('success', '填写完成。请在浏览器中检查所有字段，确认无误后手动提交。');
+      } else if (s.paused) {
+        currentStep = s.step;
+        btnCont.style.display = '';
+        btnCont.textContent = '继续（' + (s.step === 'category' ? '产品分类' : '产品ID') + ' 已完成）';
+        showStatus('info', STEP_MESSAGES[s.step] || s.message || '等待人工操作');
+      }
+    } catch (e) {}
+  }, 1500);
+}
+async function fillDxd() {
+  const btn = document.getElementById('btn-fill');
+  setLoading(btn, true);
+  try {
+    const attrs = readJsonFromEditor();
+    showStatus('info', '正在校验 JSON 并启动浏览器...');
+    const r = await fetch('/api/fill', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({attributes: attrs}),
+    });
+    const j = await r.json();
+    if (j.attributes) document.getElementById('json-editor').value = JSON.stringify(j.attributes, null, 2);
+    if (j.ok) {
+      let msg = '浏览器已启动，等待操作。';
+      if (j.warnings && j.warnings.length) msg += '\n\n提醒：\n- ' + j.warnings.join('\n- ');
+      showStatus('info', msg);
+      startPolling();
+    } else {
+      let msg = '启动失败：' + (j.error || 'Unknown');
+      if (j.errors && j.errors.length) msg += '\n\n错误：\n- ' + j.errors.join('\n- ');
+      showStatus('error', msg);
+    }
+  } catch (e) {
+    showStatus('error', 'JSON 格式错误：' + e.message);
+  }
+  setLoading(btn, false);
+}
+async function continueFill() {
+  if (!currentStep) return;
+  const btn = document.getElementById('btn-continue');
+  btn.disabled = true;
+  btn.textContent = '发送中...';
+  try {
+    await fetch('/api/fill/continue', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({step: currentStep}),
+    });
+    showStatus('info', '已发送继续信号，正在继续填写...');
+    currentStep = null;
+    btn.style.display = 'none';
+  } catch (e) {
+    showStatus('error', '发送失败：' + e.message);
+  }
+  btn.disabled = false;
+}
+async function stopFill() {
+  await fetch('/api/fill/stop', {method:'POST'});
+  if (pollTimer) clearInterval(pollTimer);
+  document.getElementById('btn-continue').style.display = 'none';
+  showStatus('info', '已尝试停止填表进程。');
+}
+
+loadExample();
+</script>
+</body>
+</html>

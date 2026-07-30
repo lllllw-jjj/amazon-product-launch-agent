@@ -6,12 +6,17 @@ cookies/
 sessions/
 secrets/
 .browser-data/
+.filler_pid.txt
+.filler_state.json
+.filler_signal.txt
+.filler.log
 
 # 仅共享经过审核的 Agent；其他 Codex 本地配置不入库。
 .codex/*
 !.codex/agents/
 .codex/agents/*
 !.codex/agents/amazon_product_launch.toml
+!.codex/config.toml.example
 
 # 运行时与本地输出
 __pycache__/
@@ -24,4 +29,7 @@ venv/
 filler_pid.txt
 filler_state.json
 screenshots/
+用户数据/
+运行输出/
+test_data.json
 .DS_Store

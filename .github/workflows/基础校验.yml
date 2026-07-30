@@ -1,0 +1,17 @@
+name: 基础校验
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  Python语法检查:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 编译检查
+        run: python -m compileall mcp/dianxiaomi_amazon

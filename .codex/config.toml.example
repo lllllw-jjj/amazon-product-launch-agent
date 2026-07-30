@@ -1,0 +1,6 @@
+# 复制为 .codex/config.toml 后使用；本地 config.toml 始终不提交。
+# 请确保 command 对应的 Python 已安装 mcp/dianxiaomi_amazon/requirements.txt。
+
+[mcp_servers.dianxiaomi_amazon_listing]
+command = "python"
+args = ["mcp/dianxiaomi_amazon/mcp_server.py"]
