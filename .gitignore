@@ -1,0 +1,27 @@
+# 密钥、会话与本地配置
+.env
+.env.*
+!.env.example
+cookies/
+sessions/
+secrets/
+.browser-data/
+
+# 仅共享经过审核的 Agent；其他 Codex 本地配置不入库。
+.codex/*
+!.codex/agents/
+.codex/agents/*
+!.codex/agents/amazon_product_launch.toml
+
+# 运行时与本地输出
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.log
+*.tmp
+filler_pid.txt
+filler_state.json
+screenshots/
+.DS_Store
