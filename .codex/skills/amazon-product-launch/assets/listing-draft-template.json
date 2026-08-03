@@ -1,0 +1,26 @@
+{
+  "verification_status": "Draft — Needs Verification",
+  "product_identity": {
+    "sku": "待确认",
+    "brand": "待确认",
+    "product_name": "待确认",
+    "marketplace": "Amazon US"
+  },
+  "confirmed_product_facts": [],
+  "unverified_claims": [],
+  "primary_keyword": "待确认",
+  "title": "",
+  "subtitle": "",
+  "bullet_points": [],
+  "product_description": "",
+  "search_terms": "",
+  "image_plan": {
+    "main_image": "仅使用已核验的真实产品资料",
+    "secondary_images": []
+  },
+  "template_validation": {
+    "template_read": false,
+    "dianxiaomi_validation": "未执行"
+  },
+  "human_todos": []
+}

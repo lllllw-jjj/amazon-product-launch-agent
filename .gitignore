@@ -16,6 +16,8 @@ secrets/
 !.codex/agents/
 .codex/agents/*
 !.codex/agents/amazon_product_launch.toml
+!.codex/skills/
+!.codex/skills/**
 !.codex/config.toml.example
 
 # 运行时与本地输出
