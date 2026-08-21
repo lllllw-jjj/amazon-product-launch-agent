@@ -1,0 +1,30 @@
+{
+  "sku": "lll-qwer-4568",
+  "fact_version": 1,
+  "product_name": "Personalized Wooden Couple Heart Tree Plaque",
+  "dimensions_cm": {"length": 15, "width": 15.6, "height": 1.5},
+  "variant_dimensions_cm": {
+    "heart_tree_and_english_engraving": {"length": 15, "width": 15.6, "height": 1.5, "weight_g": 150},
+    "heart_tree_two_piece_set": {"length": 17.6, "width": 20.3, "height": 1.5, "weight_g": 150}
+  },
+  "materials": ["wood"],
+  "colors": ["natural wood tone", "dark engraved outlines"],
+  "supported_customization": ["two names on tree trunks", "one date inside heart"],
+  "backing_options": [],
+  "approved_english_copy": [
+    "Made for Your Story",
+    "Names + Date",
+    "15 x 15.6 x 1.5 cm",
+    "17.6 x 20.3 x 1.5 cm",
+    "Wooden Heart Tree Plaque",
+    "Heart Tree",
+    "Heart Tree Two-Piece Set",
+    "English Engraving",
+    "1. Choose Your Style",
+    "2. Add Two Names",
+    "3. Add Your Date"
+  ],
+  "reference_assets": ["Supplier-provided product images inspected in Feishu on 2026-08-14; AI render permitted by user on 2026-08-14."],
+  "obsolete_image_paths": [],
+  "source": "user-confirmed product facts, product information images, and AI-render permission"
+}

@@ -1,0 +1,16 @@
+{
+  "sku": "lll-oiuy-2355",
+  "fact_version": 1,
+  "product_name": "Personalized Glass Heart Ornament",
+  "dimensions_cm": {"length": 7, "width": 7, "height": null},
+  "materials": ["glass"],
+  "colors": ["clear glass", "white ribbon"],
+  "supported_customization": ["custom details on the customizable version"],
+  "backing_options": ["ribbon hanging loop"],
+  "approved_english_copy": ["MAKE IT YOURS", "CUSTOM DETAILS", "70 mm x 70 mm", "GLASS HEART ORNAMENT", "READY TO HANG", "ADD YOUR DETAILS"],
+  "reference_assets": [
+    "User-provided supplier product images in this conversation; product form reference only."
+  ],
+  "obsolete_image_paths": [],
+  "source": "User-confirmed material, size, and customization support; user-provided product images for visible heart and ribbon construction."
+}

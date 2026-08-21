@@ -1,0 +1,45 @@
+{
+  "product_name": "",
+  "sku": "",
+  "target_market": "US",
+  "data_period": "",
+  "data_sources": [],
+  "core_terms": [],
+  "expanded_candidates": [],
+  "competitor_candidates": [],
+  "candidate_pool": [
+    {
+      "keyword": "",
+      "source": [],
+      "search_volume": null,
+      "cpc": null,
+      "competition_note": "",
+      "relevance_score_0_100": null,
+      "volume_score_0_100": null,
+      "purchase_intent_score_0_100": null,
+      "competition_score_0_100": null,
+      "ppc_cost_score_0_100": null,
+      "keyword_score_0_100": null,
+      "screening_status": "candidate",
+      "screening_note": ""
+    }
+  ],
+  "primary_keyword_comparison": [],
+  "selected_primary_keyword": "",
+  "primary_keyword_confirmation": "pending_user_confirmation",
+  "final_keyword_tiers": {
+    "core": [],
+    "secondary": [],
+    "long_tail": [],
+    "supplemental": []
+  },
+  "listing_allocation": {
+    "title": [],
+    "bullet_points": [],
+    "description_or_a_plus": [],
+    "backend_search_terms": [],
+    "initial_ppc_test": []
+  },
+  "data_gaps": [],
+  "next_update_inputs": ["Search Term Report", "PPC performance", "new competitors", "search trends"]
+}

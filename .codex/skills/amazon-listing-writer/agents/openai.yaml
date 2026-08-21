@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Listing 编写"
+  short_description: "Research and prepare verified Amazon Listing drafts."
+  default_prompt: "Use $amazon-listing-writer to research and prepare a verified Amazon US Listing draft."

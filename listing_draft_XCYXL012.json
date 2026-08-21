@@ -1,0 +1,73 @@
+{
+  "verification_status": "Draft — Needs Verification",
+  "product_identity": {
+    "sku": "XCYXL012",
+    "brand": "待确认",
+    "product_name": "Rectangular Photo Locket Necklace",
+    "marketplace": "Amazon US"
+  },
+  "confirmed_product_facts": [
+    "Supplier information: stainless steel.",
+    "Supplier information: electroplated finish.",
+    "Supplier information: gold, steel-color, and gunmetal-black variations.",
+    "Supplier information: one-photo plus engraving and two-photo plus engraving styles.",
+    "Supplier product image: hinged rectangular locket form; approximately 50 mm by 29 mm pendant.",
+    "User confirmation: buyers upload the selected photo during customization and enter engraving text in the customization process.",
+    "Approved primary keyword: photo locket necklace."
+  ],
+  "unverified_claims": [
+    "Brand and manufacturer name.",
+    "Chain length, chain material, clasp type, and exact per-variation specifications.",
+    "Packaging contents and final product/package weight.",
+    "US-facing color name for the steel-color variation.",
+    "Selling price, costs, and target profit margin."
+  ],
+  "primary_keyword": "photo locket necklace",
+  "pricing": {
+    "currency": "待确认",
+    "purchase_price_per_unit": null,
+    "procurement_shipping_per_unit": null,
+    "international_shipping_per_unit": null,
+    "target_profit_margin": null,
+    "amazon_referral_fee_rate": 0.15,
+    "procurement_total_per_unit": null,
+    "landed_cost_per_unit": null,
+    "recommended_selling_price": null,
+    "selling_price_range_30_to_50_margin": {
+      "minimum": null,
+      "maximum": null
+    },
+    "calculation_status": "Pending: user deferred price calculation.",
+    "excluded_costs_note": "No selling-price recommendation has been calculated because cost and margin inputs were deferred."
+  },
+  "title": "Custom Photo Locket Necklace, Rectangular Picture Pendant with Engraving",
+  "subtitle": "Upload a photo and add engraving during customization; choose gold, steel-color, or gunmetal-black photo-layout variations.",
+  "bullet_points": [
+    "Custom Photo Keepsake: Create a personal photo locket necklace by uploading a selected image during customization and entering your engraving text. The rectangular pendant opens to display your chosen memory, while the engraved detail adds a personal finishing touch. Choose the variation that matches the photo layout you want for your order.",
+    "One or Two Photo Options: Select a one-photo plus engraving style or a two-photo plus engraving style. The hinged rectangular locket gives each variation its own photo layout, so you can choose the presentation that suits your selected images. Review the customization details before placing the order to match the chosen variation.",
+    "Stainless Steel Construction: This photo pendant is made of stainless steel with an electroplated finish. Available variations include gold, steel-color, and gunmetal black. The supplied product dimensions show an approximately 50 mm by 29 mm rectangular pendant. Select the color and one-photo or two-photo variation that you want before personalizing it.",
+    "Made for Meaningful Details: Use a selected photo and engraving text to create a locket tailored to your order. Its rectangular form offers a different look from common heart-shaped lockets, while the opening design keeps the photo-focused format at the center. Suitable for personal keepsakes or a customized gift when the recipient and occasion are chosen by you.",
+    "Customize Before Checkout: Upload the photo you selected directly during customization, then leave the engraving text in the same process. This listing is for a rectangular photo locket necklace with color and photo-layout variations. Confirm the selected color, the one-photo or two-photo style, and your custom information before completing the purchase."
+  ],
+  "product_description": "Create a personalized rectangular photo locket necklace by uploading a selected image during customization and adding engraving text for your order. Choose a one-photo plus engraving or two-photo plus engraving style, then select from gold, steel-color, or gunmetal-black variations. The supplier identifies the pendant as stainless steel with an electroplated finish; the supplied product image shows an approximately 50 mm by 29 mm hinged rectangular pendant. Please review the selected photo layout, color, and engraving details before completing the purchase.",
+  "search_terms": "picture locket necklace photo pendant rectangular double photo two picture stainless steel open engraved custom personalized",
+  "image_plan": {
+    "main_image": "Supplier-provided product image is available for structure reference only; replace with a compliant, unwatermarked product-only main image on a pure-white background after employee review.",
+    "secondary_images": [
+      "Show the one-photo and two-photo layout options with real product photography.",
+      "Show the approximately 50 mm by 29 mm pendant dimensions using a verified, unwatermarked image.",
+      "Show the photo-upload and engraving order steps without promising unverified turnaround or packaging details."
+    ]
+  },
+  "template_validation": {
+    "template_read": true,
+    "dianxiaomi_validation": "Not run: this is a human-review Listing draft and price/brand/product-ID inputs remain pending."
+  },
+  "human_todos": [
+    "Confirm brand/manufacturer, chain specifications, packaging, and US-facing color names.",
+    "Confirm the category and product ID/GTIN or exemption manually.",
+    "Prepare unwatermarked real product images; manually complete final image review.",
+    "Provide pricing inputs only when a selling-price recommendation is required.",
+    "Do not fill, save, submit, or publish in Dianxiaomi without an explicit confirmation to fill the SKU."
+  ]
+}

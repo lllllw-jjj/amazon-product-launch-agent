@@ -1,0 +1,15 @@
+{
+  "sku": "lll-qwer-4568",
+  "fact_version": 1,
+  "target_market": "US",
+  "english_copy_scope": ["usage scene", "product detail", "customization option"],
+  "image_plan": [
+    {"image_no":1,"image_type":"Main Image","text_required":false,"english_copy_exact":[],"facts_shown":["wood","heart-tree silhouette","two names and date example"],"generation_method":"ai_render_manual_review","required_assets":[],"negative_constraints":["No overlay text","No props","Pure white RGB 255,255,255","No logos","No watermark"],"status":"ready"},
+    {"image_no":2,"image_type":"Customization","text_required":true,"english_copy_exact":["Made for Your Story","Names + Date"],"facts_shown":["two names on trunks","one date inside heart"],"generation_method":"ai_render_manual_review","required_assets":[],"negative_constraints":["Use only two names and one date","No unsupported character limits","No logos"],"status":"ready"},
+    {"image_no":3,"image_type":"Dimensions","text_required":true,"english_copy_exact":["15 x 15.6 x 1.5 cm","17.6 x 20.3 x 1.5 cm"],"dimension_values_cm":{"heart_tree_and_english_engraving":{"length":15,"width":15.6,"height":1.5},"heart_tree_two_piece_set":{"length":17.6,"width":20.3,"height":1.5}},"facts_shown":["two confirmed size sets"],"generation_method":"ai_render_manual_review","required_assets":[],"negative_constraints":["Use only canonical dimensions","No weight or package claims"],"status":"ready"},
+    {"image_no":4,"image_type":"Product Detail","text_required":true,"english_copy_exact":["Wooden Heart Tree Plaque"],"facts_shown":["wood","dark engraved outlines","heart-tree silhouette"],"generation_method":"ai_render_manual_review","required_assets":[],"negative_constraints":["No unsupported finish or construction claim","No logos"],"status":"ready"},
+    {"image_no":5,"image_type":"Usage Scene","text_required":true,"english_copy_exact":["Made for Your Story"],"facts_shown":["freestanding tabletop form","wooden heart-tree plaque"],"generation_method":"ai_render_manual_review","required_assets":[],"negative_constraints":["Indoor scene only","No unsupported performance claim","No logos"],"status":"ready"},
+    {"image_no":6,"image_type":"Backing/Options","text_required":true,"english_copy_exact":["Heart Tree","Heart Tree Two-Piece Set","English Engraving"],"facts_shown":["three confirmed styles"],"generation_method":"ai_render_manual_review","required_assets":[],"negative_constraints":["Do not imply backing or attachment options","No unconfirmed variants"],"status":"ready"},
+    {"image_no":7,"image_type":"Ordering/Usage","text_required":true,"english_copy_exact":["1. Choose Your Style","2. Add Two Names","3. Add Your Date"],"facts_shown":["style selection","two names","one date"],"generation_method":"ai_render_manual_review","required_assets":[],"negative_constraints":["No package contents","No unconfirmed order workflow"],"status":"ready"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "sku": "lll-oiuy-2355",
+  "fact_version": 1,
+  "target_market": "US",
+  "english_copy_scope": ["usage scene", "product detail", "customization option"],
+  "image_plan": [
+    {"image_no": 1, "image_type": "Main Image", "text_required": false, "english_copy_exact": [], "facts_shown": ["clear glass heart", "white ribbon hanging loop"], "generation_method": "ai_render_manual_review", "required_assets": ["user-provided product images"], "negative_constraints": ["No overlay text", "No props", "Pure white RGB 255,255,255"], "status": "ready"},
+    {"image_no": 2, "image_type": "Customization", "text_required": true, "english_copy_exact": ["MAKE IT YOURS", "CUSTOM DETAILS"], "facts_shown": ["customizable version", "glass heart", "ribbon hanging loop"], "generation_method": "ai_render_manual_review", "required_assets": ["user-provided product images"], "negative_constraints": ["Use generic placeholder details only", "Do not imply engraving method"], "status": "ready"},
+    {"image_no": 3, "image_type": "Dimensions", "text_required": true, "english_copy_exact": ["70 mm x 70 mm"], "dimension_values_cm": {"length": 7, "width": 7, "height": null}, "facts_shown": ["70 mm width", "70 mm height"], "generation_method": "ai_render_manual_review", "required_assets": ["user-provided product images"], "negative_constraints": ["Do not show thickness", "Use only canonical dimensions"], "status": "ready"},
+    {"image_no": 4, "image_type": "Product Detail", "text_required": true, "english_copy_exact": ["GLASS HEART ORNAMENT"], "facts_shown": ["glass material", "heart shape"], "generation_method": "ai_render_manual_review", "required_assets": ["user-provided product images"], "negative_constraints": ["No crystal claim", "No manufacturing claim"], "status": "ready"},
+    {"image_no": 5, "image_type": "Usage Scene", "text_required": false, "english_copy_exact": [], "facts_shown": ["hanging decoration"], "generation_method": "ai_render_manual_review", "required_assets": ["user-provided product images"], "negative_constraints": ["No packaging", "No unconfirmed season or occasion claim"], "status": "ready"},
+    {"image_no": 6, "image_type": "Backing/Options", "text_required": true, "english_copy_exact": ["READY TO HANG"], "facts_shown": ["ribbon hanging loop"], "generation_method": "ai_render_manual_review", "required_assets": ["user-provided product images"], "negative_constraints": ["No ribbon-material claim", "No unconfirmed options"], "status": "ready"},
+    {"image_no": 7, "image_type": "Ordering/Usage", "text_required": true, "english_copy_exact": ["ADD YOUR DETAILS"], "facts_shown": ["customizable version"], "generation_method": "ai_render_manual_review", "required_assets": ["user-provided product images"], "negative_constraints": ["No checkout steps", "No packaging", "No unconfirmed personalization method"], "status": "ready"}
+  ]
+}

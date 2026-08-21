@@ -1,0 +1,94 @@
+{
+  "sku": "LBW-DZBB-0608",
+  "product_name": "Crochet Beach Bag",
+  "target_market": "Amazon US",
+  "query_date": "2026-08-04",
+  "data_period": "Sif 竞品关键词信号：截至 2026-08-03 的最近 30 天；供应链图片与用户确认事实：2026-08-04。",
+  "status": "primary_keyword_pending_user_confirmation",
+  "primary_keyword_recommendation": {
+    "keyword": "crochet beach bag",
+    "status": "待用户确认",
+    "Sif_signal": "搜索量 17,757；CPC 中位数 $0.35。",
+    "reason": "与已确认的钩针/开放网眼、单肩沙滩包结构直接匹配，不含任何未确认属性。"
+  },
+  "confirmed_product_facts": [
+    "尺寸 14.2 in H × 13.4 in W；一尺寸。",
+    "轻便，可携带太阳镜、防晒霜、水瓶和沙滩巾等日常/沙滩必需品。",
+    "供应链图可见钩针/开放网眼单肩包结构。"
+  ],
+  "evidence_legend": {
+    "Sif竞品信号": "来自 Amazon US 竞品 B0GS54K9B6 的关键词信号；只用于市场选词，不构成本品事实。",
+    "产品事实": "用户确认的尺寸、轻便和携带物品事实。",
+    "图片结构": "供应链图仅支持可见的钩针/开放网眼、单肩包外观，不支持材质、里衬、口袋、闭合、颜色、定制等推断。"
+  },
+  "keyword_categories": {
+    "次关键词": [
+      {"keyword":"crochet tote bag","relevance":"高；钩针托特包结构词，可作为标题/五点候选，待补直接需求数据。","recommended_use":"Listing 候选、PPC 精准测试","evidence":"图片结构","metrics":"未获取"},
+      {"keyword":"crochet shoulder bag","relevance":"高；图片可见单肩携带形态。","recommended_use":"五点/A+、PPC 测试","evidence":"图片结构","metrics":"未获取"},
+      {"keyword":"mesh beach bag","relevance":"中高；开放网眼外观匹配，但该词覆盖的结构范围较宽。","recommended_use":"PPC 探索；人工检查搜索结果后再决定是否写入文案","evidence":"Sif竞品信号 + 图片结构","metrics":"搜索量 143,860；CPC 中位数 $0.35"},
+      {"keyword":"mesh beach tote","relevance":"中高；包型接近，仍需人工检查结果相关性。","recommended_use":"PPC 测试/后端候选","evidence":"Sif竞品信号 + 图片结构","metrics":"搜索量 4,974；CPC 未返回"},
+      {"keyword":"mesh beach bags","relevance":"中高；同类目变体词。","recommended_use":"PPC 测试/后端候选","evidence":"Sif竞品信号 + 图片结构","metrics":"搜索量 6,358；CPC 未返回"},
+      {"keyword":"mesh beach tote bags","relevance":"中高；同类目复数变体。","recommended_use":"PPC 测试/后端候选","evidence":"Sif竞品信号 + 图片结构","metrics":"搜索量 5,166；CPC 未返回"},
+      {"keyword":"tote beach bag","relevance":"中；泛托特搜索词。","recommended_use":"PPC 广泛/词组探索，不作主词","evidence":"Sif竞品信号","metrics":"搜索量 4,404；CPC 未返回"}
+    ],
+    "长尾关键词": [
+      {"keyword":"mesh tote bag for beach","relevance":"中高；产品形态+使用场景组合。","recommended_use":"PPC 词组测试；人工复核后端使用","evidence":"Sif竞品信号 + 图片结构","metrics":"搜索量 2,005；CPC 未返回"},
+      {"keyword":"lightweight beach bag","relevance":"高；轻便为已确认事实。","recommended_use":"五点/描述、PPC 测试","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"one size beach bag","relevance":"高；一尺寸为已确认规格。","recommended_use":"规格字段/五点；PPC 测试","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"beach bag 14.2 x 13.4","relevance":"高；尺寸与本品一致。","recommended_use":"规格型长尾；不建议作为主投放词","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"crochet summer bag","relevance":"中高；钩针结构与夏季使用语境匹配。","recommended_use":"描述/A+、PPC 小额测试","evidence":"图片结构","metrics":"未获取"},
+      {"keyword":"crochet vacation bag","relevance":"中高；旅行/度假语境。","recommended_use":"描述/A+、PPC 小额测试","evidence":"图片结构","metrics":"未获取"},
+      {"keyword":"vacation beach bag","relevance":"中；场景长尾。","recommended_use":"PPC 小额测试","evidence":"Sif竞品信号","metrics":"未返回"}
+    ],
+    "属性关键词": [
+      {"keyword":"crochet bag","relevance":"高；用户确认产品名及图片可见结构。","recommended_use":"文案基础词、PPC 测试","evidence":"产品事实 + 图片结构","metrics":"未获取"},
+      {"keyword":"open mesh bag","relevance":"中高；仅描述可见开放网眼外观。","recommended_use":"PPC/搜索结果复核候选；不当作材质承诺","evidence":"图片结构","metrics":"未获取"},
+      {"keyword":"lightweight bag","relevance":"高；轻便为已确认事实。","recommended_use":"五点/描述候选","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"14.2 x 13.4 beach bag","relevance":"高；已确认规格。","recommended_use":"规格字段/描述候选","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"one size tote bag","relevance":"中高；一尺寸已确认、托特形态来自图片。","recommended_use":"规格描述候选","evidence":"产品事实 + 图片结构","metrics":"未获取"}
+    ],
+    "场景关键词": [
+      {"keyword":"beach bag","relevance":"高；用户明确沙滩使用场景。","recommended_use":"基础场景词、PPC 广泛探索","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"summer beach bag","relevance":"中高；季节/沙滩语境。","recommended_use":"描述/A+、PPC 测试","evidence":"图片结构","metrics":"未获取"},
+      {"keyword":"beach vacation bag","relevance":"中高；度假使用语境。","recommended_use":"描述/A+、PPC 测试","evidence":"Sif竞品信号 + 图片结构","metrics":"未返回"},
+      {"keyword":"beach day bag","relevance":"中；日常沙滩出行语境。","recommended_use":"描述/A+ 候选","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"summer tote bag","relevance":"中；夏季托特泛场景。","recommended_use":"PPC 探索，先检查搜索结果","evidence":"图片结构","metrics":"未获取"}
+    ],
+    "人群关键词": [
+      {"keyword":"beach tote bags for women","relevance":"中；来自竞品搜索信号，但本品未确认性别定位。","recommended_use":"仅 PPC 探索；不要在 Listing 写成女性专属","evidence":"Sif竞品信号","metrics":"搜索量 16,924；CPC 未返回"},
+      {"keyword":"crochet bag for women","relevance":"中；市场人群说法，非本品事实。","recommended_use":"仅 PPC 探索；不要在 Listing 写成女性专属","evidence":"图片结构（仅产品形态）","metrics":"未获取"},
+      {"keyword":"beachgoer tote bag","relevance":"中；使用人群语境，但没有需求数据。","recommended_use":"描述/A+ 候选，暂不作投放优先词","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"vacation traveler beach bag","relevance":"中；度假旅行人群语境。","recommended_use":"描述/A+ 候选，暂不作投放优先词","evidence":"产品事实","metrics":"未获取"}
+    ],
+    "问题或需求关键词": [
+      {"keyword":"lightweight bag for beach","relevance":"高；把已确认轻便与沙滩场景组合。","recommended_use":"五点/描述、PPC 测试","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"beach bag for sunscreen and towel","relevance":"高；只基于用户确认可携带物品。","recommended_use":"五点/描述候选；不声称容量等级或承重","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"beach bag for water bottle","relevance":"高；水瓶为已确认携带物品。","recommended_use":"五点/描述候选","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"easy carry beach bag","relevance":"高；轻便携带为已确认事实。","recommended_use":"五点/描述候选","evidence":"产品事实","metrics":"未获取"},
+      {"keyword":"everyday essentials tote","relevance":"中高；日常必需品携带为已确认用途。","recommended_use":"描述/A+ 候选","evidence":"产品事实","metrics":"未获取"}
+    ],
+    "同义词或变体词": [
+      {"keyword":"beach bag crochet","relevance":"高；主词倒装变体。","recommended_use":"后端/PPC；避免标题重复","evidence":"Sif竞品信号","metrics":"搜索量 4,297；CPC 中位数 $0.35"},
+      {"keyword":"crochet beach bags","relevance":"高；主词复数变体。","recommended_use":"后端/PPC；避免标题重复","evidence":"Sif竞品信号","metrics":"未返回"},
+      {"keyword":"beach crochet bag","relevance":"高；主词词序变体。","recommended_use":"后端/PPC；避免标题重复","evidence":"Sif竞品信号","metrics":"未返回"},
+      {"keyword":"beach shoulder bag","relevance":"高；图片可见单肩包形态的场景变体。","recommended_use":"五点/描述、PPC 测试","evidence":"图片结构","metrics":"未获取"},
+      {"keyword":"bag for beach","relevance":"中；泛场景变体。","recommended_use":"PPC 探索；不作主词","evidence":"Sif竞品信号","metrics":"搜索量 5,404；CPC 未返回"},
+      {"keyword":"beach tote","relevance":"中；泛类目叫法，存在较高错配风险。","recommended_use":"PPC 广泛探索；不作 Listing 主词","evidence":"Sif竞品信号","metrics":"搜索量 210,993；CPC 中位数 $0.43"}
+    ]
+  },
+  "excluded_or_pending_verification": [
+    {"keyword_group":"custom name, personalized, monogram, bachelorette","reason":"竞品信号涉及定制，但本 SKU 未确认提供姓名定制。"},
+    {"keyword_group":"cotton, straw, raffia, paper, yarn","reason":"实际材质未确认。"},
+    {"keyword_group":"white, pink, green, beige 及其他颜色词","reason":"具体颜色/变体未确认。"},
+    {"keyword_group":"lining, pocket, zipper, closure, secure","reason":"里衬、口袋和闭合方式未确认。"},
+    {"keyword_group":"large crochet beach bag, oversized beach bag","reason":"尺寸虽已知，但“large/oversized”相对于类目标准尚未验证。"},
+    {"keyword_group":"knit beach bag, knit tote bag","reason":"knit 与 crochet 的工艺/结构不能直接等同，且本品未确认。"}
+  ],
+  "data_gaps_and_next_actions": [
+    "以上每条均标注 Amazon US、查询日 2026-08-04；只有 Sif 已返回的词保留搜索量/CPC，未返回即标为未获取，未虚构数据。",
+    "先由用户确认主关键词 crochet beach bag，才能进入最终 Listing 草拟环节。",
+    "对 mesh beach bag、mesh beach tote、beach tote 做 Amazon US 搜索结果人工相关性复核，再决定投放匹配方式与否进入后端词。",
+    "补充材质、是否姓名定制、颜色变体、内衬/口袋/闭合方式后，才可扩展相应属性词。",
+    "上线后以 Search Term Report、CTR、CVR、订单、CPC、ACOS/ROAS 复筛 PPC 词。"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "product_name": "Personalized Wooden Couple Heart Tree Plaque",
+  "sku": "lll-qwer-4568",
+  "target_market": "US",
+  "data_period": "SellerSprite: 2026-06 to 2026-07; compiled 2026-08-14",
+  "data_sources": [
+    {
+      "source": "User-confirmed product facts and images",
+      "scope": "wooden tabletop heart-tree plaque; two names and a date can be customized; single, two-piece, and engraved variants"
+    },
+    {
+      "source": "SellerSprite keyword_miner",
+      "marketplace": "US",
+      "period": "2026-06 to 2026-07",
+      "status": "not cross-validated with Sif"
+    },
+    {
+      "source": "SellerSprite ASIN detail",
+      "marketplace": "US",
+      "period": "queried 2026-08-14",
+      "competitor_asins": ["B0H441NF9G", "B0H5K5MZYV", "B0H4G6C6YQ"]
+    },
+    {
+      "source": "Sif market_screen_keyword_opportunities",
+      "marketplace": "US",
+      "period": "2026-07-26 (returned 2026-08-14)",
+      "scope": "personalized couple gifts: 266 monthly searches, $1.93 reference CPC; adjacent term only, not exact core-term validation"
+    }
+  ],
+  "core_terms": [
+    "personalized couple heart tree plaque",
+    "custom wooden couple plaque",
+    "personalized wooden anniversary gift",
+    "couple heart tree gift"
+  ],
+  "expanded_candidates": [
+    "personalized family tree", "custom family tree", "family tree decor", "family tree wall decor",
+    "wooden anniversary gift", "anniversary gift for couple", "personalized couple gift", "personalized wooden sign",
+    "custom family name sign", "custom name gift", "personalized wedding gift", "wedding gifts for couples",
+    "engagement gift for couple", "newlywed gift", "wooden wedding keepsake", "couple wooden plaque",
+    "custom couple plaque", "heart tree plaque", "personalized heart tree", "custom heart tree",
+    "two roots one heart gift", "couple name plaque", "names and date gift", "romantic wooden gift",
+    "wife husband anniversary gift", "gift for husband and wife", "wedding anniversary keepsake",
+    "personalized valentines gift", "personalized christmas gift for couples", "bridal shower gift",
+    "tabletop wedding decor", "wooden table decor", "couple table decoration"
+  ],
+  "competitor_candidates": [
+    "personalized couple heart tree wooden block", "custom wedding gifts", "wedding plaque for couple",
+    "couple heart tree plaque", "personalized engagement gifts", "personalized couple heart tree wooden plaque",
+    "custom wooden tree plaque for couples", "customized couple gifts for him and her",
+    "anniversary table decorations", "personalized wooden keepsake plaque", "two roots one heart wedding decor",
+    "engagement gifts", "bridal shower gift", "newlywed gift"
+  ],
+  "candidate_pool": [
+    {"keyword":"personalized couple heart tree plaque","source":["product fact","competitor-title signal"],"search_volume":null,"cpc":null,"competition_note":"Exact visible product form; no standalone quantitative data.","relevance_score_0_100":100,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"focus","screening_note":"Strongest exact-match candidate; requires Sif cross-validation."},
+    {"keyword":"custom wooden couple plaque","source":["product fact","competitor-title signal"],"search_volume":null,"cpc":null,"competition_note":"Exact material and customization intent; no standalone quantitative data.","relevance_score_0_100":98,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"focus","screening_note":"High relevance; requires Sif cross-validation."},
+    {"keyword":"heart tree plaque","source":["product image","competitor-title signal"],"search_volume":null,"cpc":null,"competition_note":"Exact design phrase, but demand data unavailable.","relevance_score_0_100":97,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"focus","screening_note":"Use for exact-phrase research and PPC test after validation."},
+    {"keyword":"personalized wooden anniversary gift","source":["product fact","SellerSprite expansion"],"search_volume":null,"cpc":null,"competition_note":"Material and occasion match; quantitative record not returned for exact term.","relevance_score_0_100":94,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"focus","screening_note":"Relevant long-tail intent; requires validation."},
+    {"keyword":"anniversary gift for couple","source":["SellerSprite keyword_miner 2026-07"],"search_volume":50812,"cpc":1.93,"competition_note":"72,876 products; broad gift query, not product-specific.","relevance_score_0_100":72,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"focus","screening_note":"High-demand discovery/PPC candidate only; not suitable as primary keyword without cross-validation."},
+    {"keyword":"family tree wall decor","source":["SellerSprite keyword_miner 2026-07"],"search_volume":17191,"cpc":0.46,"competition_note":"20,593 products; strong volume but wall-decor intent conflicts with tabletop form.","relevance_score_0_100":42,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"excluded","screening_note":"Do not use in Listing until wall-mount capability is confirmed; may be a discovery reference only."},
+    {"keyword":"personalized wedding gift","source":["SellerSprite keyword_miner 2026-07"],"search_volume":1923,"cpc":1.92,"competition_note":"94,265 products; broad occasion term.","relevance_score_0_100":76,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"secondary","screening_note":"Relevant occasion term; requires cross-validation."},
+    {"keyword":"personalized wooden sign","source":["SellerSprite keyword_miner 2026-07"],"search_volume":1214,"cpc":1.07,"competition_note":"10,604 products; wording may imply a sign rather than a freestanding plaque.","relevance_score_0_100":67,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"secondary","screening_note":"Use only if category and customer language confirm sign intent."},
+    {"keyword":"custom family name sign","source":["SellerSprite keyword_miner 2026-07"],"search_volume":547,"cpc":0.93,"competition_note":"8,529 products; family-name intent is broader than couple-name customization.","relevance_score_0_100":48,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"supplemental","screening_note":"Reserve for testing only; do not make a product claim about family names unless supported by customization rules."},
+    {"keyword":"personalized family tree","source":["SellerSprite keyword_miner 2026-06"],"search_volume":null,"cpc":0.95,"competition_note":"43,198 products; demand figures unavailable for returned month.","relevance_score_0_100":70,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"secondary","screening_note":"Semantic match but family-tree expectations may differ from two-name couple design."},
+    {"keyword":"custom family tree","source":["SellerSprite keyword_miner 2026-06"],"search_volume":null,"cpc":1.02,"competition_note":"3,250 products; demand figures unavailable for returned month.","relevance_score_0_100":66,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"secondary","screening_note":"Test only after validating shopper expectation and customization capacity."},
+    {"keyword":"family tree decor","source":["SellerSprite keyword_miner 2026-06"],"search_volume":null,"cpc":0.32,"competition_note":"115,494 products; broad decor phrase and demand figures unavailable.","relevance_score_0_100":45,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"supplemental","screening_note":"Broad discovery phrase; not primary-keyword eligible."},
+    {"keyword":"personalized couple gift","source":["SellerSprite keyword_miner 2026-06"],"search_volume":null,"cpc":1.64,"competition_note":"517 products; returned month lacks demand figures.","relevance_score_0_100":81,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"secondary","screening_note":"Relevant gift intent; validate current demand before PPC allocation."},
+    {"keyword":"personalized couple gifts","source":["Sif market_screen_keyword_opportunities 2026-07-26"],"search_volume":266,"cpc":1.93,"competition_note":"Top-three click concentration 13%; conversion rate 1.22%; adjacent plural term rather than an exact product phrase.","relevance_score_0_100":79,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"secondary","screening_note":"Cross-validated only as an adjacent term; suitable for controlled PPC testing, not primary-keyword selection."},
+    {"keyword":"custom name gift","source":["SellerSprite keyword_miner 2026-06"],"search_volume":null,"cpc":1.87,"competition_note":"151,284 products; very broad across product types.","relevance_score_0_100":52,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"supplemental","screening_note":"Broad customization phrase; not primary-keyword eligible."},
+    {"keyword":"couple heart tree wooden plaque","source":["competitor-title signal","product fact"],"search_volume":null,"cpc":null,"competition_note":"Exact phrase assembled from two closely matching competitor titles; no keyword metric.","relevance_score_0_100":99,"volume_score_0_100":null,"purchase_intent_score_0_100":null,"competition_score_0_100":null,"ppc_cost_score_0_100":null,"keyword_score_0_100":null,"screening_status":"focus","screening_note":"Exact commercial descriptor for next data pull."}
+  ],
+  "primary_keyword_comparison": [
+    {"keyword":"personalized couple heart tree plaque","fit":"exact product and customization fit","evidence":"user facts + three competitor title signals","quantitative_status":"not cross-validated; no standalone volume"},
+    {"keyword":"custom wooden couple plaque","fit":"exact material, format and audience fit","evidence":"user facts + competitor title signals","quantitative_status":"not cross-validated; no standalone volume"},
+    {"keyword":"heart tree plaque","fit":"exact visual-design fit","evidence":"user image + competitor title signals","quantitative_status":"not cross-validated; no standalone volume"},
+    {"keyword":"anniversary gift for couple","fit":"high occasion relevance but broad product fit","evidence":"SellerSprite 2026-07: 50,812 searches, $1.93 mean bid","quantitative_status":"not cross-validated with Sif"}
+  ],
+  "selected_primary_keyword": "heart tree plaque",
+  "primary_keyword_confirmation": "confirmed_by_user",
+  "final_keyword_tiers": {
+    "core": ["personalized couple heart tree plaque", "custom wooden couple plaque", "heart tree plaque"],
+    "secondary": ["personalized wooden anniversary gift", "personalized couple gift", "personalized wedding gift", "couple heart tree wooden plaque", "custom couple plaque", "couple wooden plaque", "personalized family tree", "custom family tree"],
+    "long_tail": ["anniversary gift for couple", "wedding gifts for couples", "engagement gift for couple", "newlywed gift", "wooden wedding keepsake", "two roots one heart gift", "couple name plaque", "names and date gift", "wife husband anniversary gift", "gift for husband and wife", "wedding anniversary keepsake", "bridal shower gift", "tabletop wedding decor", "romantic wooden gift"],
+    "supplemental": ["personalized wooden sign", "custom family name sign", "family tree decor", "custom name gift", "personalized valentines gift", "personalized christmas gift for couples", "wooden table decor", "couple table decoration"]
+  },
+  "listing_allocation": {
+    "title": [],
+    "bullet_points": [],
+    "description_or_a_plus": [],
+    "backend_search_terms": [],
+    "initial_ppc_test": ["personalized couple heart tree plaque", "custom wooden couple plaque", "heart tree plaque", "personalized wooden anniversary gift", "personalized couple gift", "personalized wedding gift", "anniversary gift for couple", "couple heart tree wooden plaque", "custom couple plaque", "couple wooden plaque", "personalized family tree", "custom family tree", "wooden wedding keepsake", "couple name plaque", "names and date gift", "wedding anniversary keepsake", "wife husband anniversary gift", "gift for husband and wife", "engagement gift for couple", "newlywed gift"]
+  },
+  "data_gaps": [
+    "Sif cross-validation could not be completed because the configured tools do not expose the required niche-evaluation entry point.",
+    "Sif retry: no data was returned for 'personalized couple heart tree plaque' or 'couple heart tree'; the adjacent term 'personalized couple gifts' returned one opportunity record, but does not validate the exact core terms.",
+    "User selected 'heart tree plaque' as the primary keyword on 2026-08-14. The exact term still requires quantitative cross-validation before it is treated as demand-validated.",
+    "No validated search volume, conversion, competition, or PPC data exists for the three exact-match core candidates.",
+    "Confirm whether the product is tabletop-only or can also be wall-mounted before using any wall-decor term.",
+    "Confirm the exact customization rule: number of names, character limit, date format, and whether family-name personalization is supported.",
+    "Confirm category placement before final Listing allocation."
+  ],
+  "next_update_inputs": ["Sif keyword cross-validation", "Search Term Report", "PPC performance", "new competitors", "search trends"]
+}

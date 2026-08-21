@@ -1,0 +1,19 @@
+{
+  "product_name": "Daisy keychain",
+  "sku": "lll-0000-8888",
+  "fact_version": 1,
+  "marketplace": "Amazon US",
+  "confirmed_colors": ["black", "green", "grey", "pink", "brown"],
+  "confirmed_options": ["custom name on strap", "metal key ring", "daisy decoration", "decorative beads", "independent packaging"],
+  "dimension_values_cm": {},
+  "approved_copy": {
+    "customization": "Personalized name",
+    "colors": "Black, Green, Grey, Pink, Brown",
+    "occasions": "Birthdays, weddings, travel, graduation, holidays, parties, gifting"
+  },
+  "visual_warnings": [
+    "Exact strap/bead materials are not confirmed; do not label as leather, silicone, or wood.",
+    "Exact dimensions and weight are not provided; image 3 requires manual replacement before listing use.",
+    "Do not reproduce supplier brand or watermarked text from reference images."
+  ]
+}

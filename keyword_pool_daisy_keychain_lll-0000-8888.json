@@ -1,0 +1,74 @@
+{
+  "product_name": "Daisy keychain",
+  "sku": "lll-0000-8888",
+  "target_market": "US",
+  "data_period": "SIF: 2026-08-17, latest 30 days; SellerSprite: 2026.07 and 2026.06 monthly data",
+  "data_sources": [
+    {"source":"Feishu Bitable","scope":"User-confirmed facts: product name Daisy keychain, customizable name, Amazon US"},
+    {"source":"SIF","scope":"Competitor ASIN keyword signals, Amazon US, latest 30 days"},
+    {"source":"SellerSprite","scope":"Keyword miner returned four exact terms for 2026.07 and 2026.06; competitor reverse-keyword call returned 0 rows"}
+  ],
+  "core_terms": [
+    {"keyword":"personalized keychain","basis":"Direct customization intent","status":"candidate","seller_sprite_202607_searches":19694},
+    {"keyword":"name keychain","basis":"Direct customization intent","status":"candidate","seller_sprite_202607_searches":17131},
+    {"keyword":"daisy keychain","basis":"Direct product-name match","status":"candidate","seller_sprite_202607_searches":2545}
+  ],
+  "expanded_candidates": [
+    {"keyword":"custom name keychain","source":["SIF:B0HC2S4ZJP","SellerSprite:2026.07"],"search_volume":5479,"cpc":1.3,"relevance":95,"status":"candidate","seller_sprite_purchases":404,"seller_sprite_purchase_rate":0.0737,"seller_sprite_spr":10},
+    {"keyword":"personalized name keychain","source":["SIF:B0HC2S4ZJP"],"search_volume":2070,"cpc":null,"relevance":95,"status":"candidate"},
+    {"keyword":"name keychain personalized","source":["SIF:B0HC2S4ZJP"],"search_volume":5611,"cpc":null,"relevance":94,"status":"candidate"},
+    {"keyword":"personalized key chain","source":["SIF:B0HC2S4ZJP"],"search_volume":4207,"cpc":0.95,"relevance":92,"status":"candidate"},
+    {"keyword":"personalized keychains","source":["SIF:B0HC2S4ZJP"],"search_volume":2540,"cpc":0.85,"relevance":90,"status":"candidate"},
+    {"keyword":"personalized keychains for women","source":["SIF:B0HC2S4ZJP"],"search_volume":3388,"cpc":null,"relevance":82,"status":"candidate","note":"Audience not user-confirmed"},
+    {"keyword":"keychain with name","source":["SIF:B0HC2S4ZJP"],"search_volume":null,"cpc":null,"relevance":91,"status":"candidate"},
+    {"keyword":"name keychains","source":["SIF:B0HC2S4ZJP"],"search_volume":null,"cpc":null,"relevance":88,"status":"candidate"},
+    {"keyword":"flower keychain","source":["SIF:B0HC2S4ZJP"],"search_volume":8227,"cpc":0.35,"relevance":84,"status":"candidate","note":"Expansion of daisy concept"},
+    {"keyword":"cute keychain","source":["SIF:B0HC2S4ZJP"],"search_volume":133684,"cpc":0.35,"relevance":65,"status":"candidate","note":"Broad intent; visual positioning needs confirmation"},
+    {"keyword":"cute keychains for backpacks","source":["SIF:B0HC2S4ZJP"],"search_volume":7666,"cpc":0.35,"relevance":68,"status":"candidate","note":"Use case not user-confirmed"},
+    {"keyword":"keychain for backpack","source":["SIF:B0HC2S4ZJP"],"search_volume":14338,"cpc":0.35,"relevance":68,"status":"candidate","note":"Use case not user-confirmed"},
+    {"keyword":"keychains for backpacks","source":["SIF:B0HC2S4ZJP"],"search_volume":39257,"cpc":null,"relevance":68,"status":"candidate","note":"Use case not user-confirmed"},
+    {"keyword":"keychains for women","source":["SIF:B0HC2S4ZJP"],"search_volume":56060,"cpc":0.35,"relevance":62,"status":"candidate","note":"Audience not user-confirmed"},
+    {"keyword":"keychain for car keys","source":["SIF:B0HC2S4ZJP"],"search_volume":19459,"cpc":0.35,"relevance":60,"status":"candidate","note":"Use case not user-confirmed"},
+    {"keyword":"bead keychain","source":["SIF:B0HC2S4ZJP"],"search_volume":4383,"cpc":0.35,"relevance":45,"status":"hold","note":"Material/structure not user-confirmed"},
+    {"keyword":"leather keychain","source":["competitor title"],"search_volume":null,"cpc":null,"relevance":25,"status":"reject","note":"Material not user-confirmed"},
+    {"keyword":"engraved keychain","source":["competitor title"],"search_volume":null,"cpc":null,"relevance":25,"status":"reject","note":"Process not user-confirmed"},
+    {"keyword":"jellycat keychain","source":["SIF:B0HC2S4ZJP"],"search_volume":72005,"cpc":null,"relevance":5,"status":"reject","note":"Brand/trademark term"}
+  ],
+  "competitor_candidates": [
+    {"asin":"B0HC2S4ZJP","title":"HINFKA Personalized Name Leather Keychain with Daisy Beads","note":"Research only; do not copy leather/beads as product facts"},
+    {"asin":"B0HCB7NRSM","title":"WANDER PRINTS Personalized Leather Beaded Keychain for Best Friend","note":"Research only; do not copy brand/material/audience claims"},
+    {"asin":"B0CQKPRKCJ","title":"Flower Charm for Women Cute Keychain for Car Keys Silicone Bead Purse Charms","note":"Research only; do not copy audience/use/material claims"}
+  ],
+  "candidate_pool": [
+    {"keyword":"daisy keychain","source":["SellerSprite:2026.07","SIF:B0HC2S4ZJP"],"search_volume":2545,"cpc":0.41,"relevance_score_0_100":98,"volume_score_0_100":45,"purchase_intent_score_0_100":80,"competition_score_0_100":82,"ppc_cost_score_0_100":88,"keyword_score_0_100":79,"screening_status":"focus","screening_note":"User-confirmed primary keyword; metrics retained by source and period."},
+    {"keyword":"name keychain","source":["SellerSprite:2026.07","SIF:B0HC2S4ZJP"],"search_volume":17131,"cpc":1.22,"relevance_score_0_100":95,"volume_score_0_100":78,"purchase_intent_score_0_100":88,"competition_score_0_100":65,"ppc_cost_score_0_100":62,"keyword_score_0_100":78,"screening_status":"focus","screening_note":"High purchase rate; secondary focus term."},
+    {"keyword":"personalized keychain","source":["SellerSprite:2026.07","SIF:B0HC2S4ZJP"],"search_volume":19694,"cpc":2.15,"relevance_score_0_100":95,"volume_score_0_100":82,"purchase_intent_score_0_100":76,"competition_score_0_100":70,"ppc_cost_score_0_100":45,"keyword_score_0_100":74,"screening_status":"focus","screening_note":"High demand; higher bid than primary term."}
+  ],
+  "primary_keyword_comparison": [
+    {"keyword":"personalized keychain","sif_signal":"search volume 16959; CPC median 0.92; natural-dominant signal","seller_sprite_signal":"2026.07 searches 19694; purchases 475; purchase rate 2.41%; SPR 11; bid 2.15","recommendation":"Priority candidate; demand is cross-validated"},
+    {"keyword":"name keychain","sif_signal":"search volume 14343; traffic share 8.65%; ad-dependent signal","seller_sprite_signal":"2026.07 searches 17131; purchases 620; purchase rate 3.62%; SPR 15; bid 1.22","recommendation":"Priority candidate; strongest purchase rate among the three"},
+    {"keyword":"daisy keychain","sif_signal":"Appears in competitor signal list; standalone volume unavailable","seller_sprite_signal":"2026.07 searches 2545; purchases 86; purchase rate 3.37%; SPR 2; bid 0.41","recommendation":"Highest product relevance and lowest SPR; demand is cross-validated"}
+  ],
+  "selected_primary_keyword": "daisy keychain",
+  "primary_keyword_confirmation": "confirmed_by_user",
+  "final_keyword_tiers": {
+    "core":["personalized keychain","name keychain","daisy keychain"],
+    "secondary":["custom name keychain","personalized name keychain","name keychain personalized","personalized key chain","personalized keychains","flower keychain"],
+    "long_tail":["keychain with name","personalized keychains for women","cute keychains for backpacks","keychain for backpack","keychains for backpacks","keychains for women","keychain for car keys"],
+    "supplemental":["name keychains","key chain for women"]
+  },
+  "listing_allocation": {
+    "title":["Awaiting primary-keyword confirmation","daisy keychain","personalized/name keychain"],
+    "bullet_points":["custom name keychain","personalized name keychain","flower keychain after visual fact check","backpack/women/car-key use cases pending"],
+    "description_or_a_plus":["personalized key chain","name keychain personalized","personalized keychains"],
+    "backend_search_terms":["keychain with name","name keychains","personalized keychains for women","keychains for backpacks"],
+    "initial_ppc_test":["personalized keychain","name keychain","daisy keychain","custom name keychain","flower keychain"]
+  },
+  "data_gaps":[
+    "SellerSprite 202608 returned 0 rows; 2026.07 was used as the latest available monthly snapshot",
+    "SIF and SellerSprite use different definitions and time windows; metrics are kept separate, not merged",
+    "Material, size, color, attachment method, use case, and customization process are not user-confirmed",
+    "Primary keyword must be confirmed before final Listing generation"
+  ],
+  "next_update_inputs":["SellerSprite available-month data","Search Term Report","PPC performance","new competitors","search trends"]
+}

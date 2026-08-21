@@ -1,0 +1,68 @@
+{
+  "verification_status": "Draft — Needs Verification",
+  "product_identity": {
+    "sku": "lll-0000-8888",
+    "brand": "Pending confirmation",
+    "product_name": "Daisy keychain",
+    "marketplace": "Amazon US"
+  },
+  "confirmed_product_facts": [
+    "User-confirmed product name: daisy keychain",
+    "User-confirmed customization: name personalization",
+    "Image-visible structure: key ring, name strap, daisy decoration, decorative beads",
+    "Image/table color options: black, green, grey, pink, brown",
+    "Supplier attribute image states independent packaging and gift/occasion use cases"
+  ],
+  "unverified_claims": [
+    "Exact strap, bead, and finish materials",
+    "Dimensions, weight, durability, attachment method, and customization process",
+    "Brand ownership and any compliance/certification claims"
+  ],
+  "primary_keyword": "daisy keychain",
+  "keyword_gate": {
+    "keyword_pool_path": "keyword_pool_daisy_keychain_lll-0000-8888.json",
+    "keyword_pool_saved": true,
+    "primary_keyword_confirmed": true,
+    "keyword_allocation_completed": true
+  },
+  "pricing": {
+    "currency": "USD",
+    "purchase_price_per_unit": null,
+    "procurement_shipping_per_unit": null,
+    "international_shipping_per_unit": null,
+    "target_profit_margin": null,
+    "amazon_referral_fee_rate": 0.15,
+    "procurement_total_per_unit": null,
+    "landed_cost_per_unit": null,
+    "recommended_selling_price": null,
+    "selling_price_range_30_to_50_margin": {"minimum": null, "maximum": null},
+    "calculation_status": "Not calculated per user request",
+    "excluded_costs_note": "No price recommendation is provided; all cost inputs are pending."
+  },
+  "title": "Daisy Keychain Personalized Name Key Ring, Floral Gift for Women",
+  "subtitle": "Personalized daisy keychain with a name strap and colorful bead charm for birthdays, weddings, travel, and everyday gifts",
+  "bullet_points": [
+    "PERSONALIZED NAME DETAIL: Make this daisy keychain your own with a custom name displayed on the strap. The personalized format helps family members, friends, classmates, or gift recipients identify and enjoy a distinctive key ring while keeping the product focused on the name customization shoppers are seeking.",
+    "DAISY-INSPIRED STYLE: A daisy decoration and coordinated bead arrangement create a cheerful floral accent for everyday carry. Multiple shown color options, including black, green, grey, pink, and brown, make it easier to choose a look for a recipient, outfit, bag, or seasonal gift presentation.",
+    "KEY RING AND DECORATIVE DETAILS: The design combines a metal key ring, a name strap, a daisy element, and decorative beads in one compact accessory. Exact material composition, dimensions, and customization process are pending supplier verification and should be confirmed before customer-facing publication.",
+    "GIFT-READY OCCASIONS: Use the personalized daisy keychain as a small gift for birthdays, weddings, travel, graduation, holidays, parties, or everyday appreciation. The name detail provides a personal touch for friends, family members, classmates, and other recipients without requiring a large gift.",
+    "INDEPENDENTLY PACKED: The supplier information indicates independent packaging, supporting a simple handoff for gifting. Pair the name keychain with a personal note or use it as a small keepsake for a friend, family member, child, or classmate; packaging contents and included accessories remain pending verification."
+  ],
+  "product_description": "Add a personal touch to everyday carry with a daisy keychain customized with a name. The design shown combines a key ring, name strap, daisy decoration, and decorative beads, with black, green, grey, pink, and brown options shown. It is positioned for birthdays, weddings, travel, graduation, holidays, parties, and thoughtful everyday gifting. Exact materials, dimensions, customization process, and package contents require final supplier verification.",
+  "search_terms": "custom name keychain personalized name keychain name keychain personalized key chain flower keychain floral keyring gift for women girls friends classmates birthday wedding graduation travel holiday party keepsake daisy charm name tag bag accessory",
+  "image_plan": {
+    "main_image": "User-provided product image reviewed; final main-image compliance and background review remain human tasks.",
+    "secondary_images": ["User-provided color lineup image", "User-provided product attributes image"]
+  },
+  "template_validation": {
+    "template_read": true,
+    "dianxiaomi_validation": "Not executed; no fill authorization requested"
+  },
+  "human_todos": [
+    "Confirm exact materials, dimensions, weight, customization process, and package contents",
+    "Confirm brand field and whether the displayed supplier brand may be used",
+    "Review images for Amazon main-image/background and text-overlay compliance",
+    "Provide cost inputs later if a price recommendation is needed",
+    "Manually confirm category/product ID, save, and submit in Dianxiaomi"
+  ]
+}

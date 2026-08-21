@@ -1,0 +1,60 @@
+{
+  "verification_status": "Draft — Needs Verification",
+  "product_identity": {
+    "sku": "lll-wjdk-4568",
+    "brand": "待确认",
+    "product_name": "Personalized Stained Glass Suncatcher",
+    "marketplace": "Amazon US"
+  },
+  "confirmed_product_facts": [
+    "Round glass hanging suncatcher customized from a customer photo and optional name.",
+    "Product supports pet, couple, people, and photo-based designs.",
+    "Glass material; hanging chain and gift box are included.",
+    "Available sizes stated by supplier: 9 x 9 cm, 10 x 10 cm, 15 x 15 cm, 16 x 16 cm, 20 x 20 cm, and 30 x 30 cm."
+  ],
+  "unverified_claims": [
+    "Brand name.",
+    "Exact inch conversion and variation mapping for each size.",
+    "Photo upload interface and order proofing workflow.",
+    "Shipping lead time, country of origin, care instructions, and any safety or compliance information.",
+    "Pricing and profitability inputs."
+  ],
+  "primary_keyword": "personalized stained glass suncatcher",
+  "keyword_gate": {
+    "keyword_pool_path": "keyword_pool_lll-wjdk-4568.json",
+    "keyword_pool_saved": true,
+    "primary_keyword_confirmed": true,
+    "keyword_allocation_completed": true
+  },
+  "pricing": {
+    "currency": "待确认",
+    "purchase_price_per_unit": null,
+    "procurement_shipping_per_unit": null,
+    "international_shipping_per_unit": null,
+    "target_profit_margin": null,
+    "amazon_referral_fee_rate": 0.15,
+    "procurement_total_per_unit": null,
+    "landed_cost_per_unit": null,
+    "recommended_selling_price": null,
+    "selling_price_range_30_to_50_margin": {"minimum": null, "maximum": null},
+    "calculation_status": "待确认—按用户要求暂不计算价格",
+    "excluded_costs_note": "采购价、采购运费、头程及其他未提供成本均未计入。"
+  },
+  "title": "Personalized Stained Glass Suncatcher, Custom Photo Window Hanging",
+  "subtitle": "Turn a favorite photo into a round glass window hanging with a custom name for pet, couple, family, or memorial gifting.",
+  "bullet_points": [
+    "PERSONALIZED PHOTO KEEPSAKE — Turn a favorite pet, couple, family, or portrait photo into a colorful round window hanging. Add a name to make the design feel personal and display a meaningful memory where sunlight can pass through. Each piece is made to celebrate the story you choose to share in a sunny space.",
+    "A GIFT WITH A PERSONAL STORY — Create a thoughtful custom photo gift for pet lovers, couples, families, or someone remembering a special companion. The personalized design suits birthdays, anniversaries, weddings, housewarmings, memorial moments, and everyday window decor when you want a gift that feels made for one person throughout the year.",
+    "GLASS WINDOW HANGING — This round suncatcher is made of glass and includes a hanging chain for display plus a gift box for presentation. Choose from the offered size options to suit a window, wall area, or gift plan. Please verify the selected size in the variation before ordering for a ready-to-give presentation.",
+    "COLORFUL SUNLIT DISPLAY — Hang the glass piece near a bright window to enjoy its colorful stained-glass-style artwork as part of your home decor. The round format works as a distinctive window accent for living rooms, bedrooms, entryways, studios, or a favorite sunny corner at home with light and color every day.",
+    "MADE FOR PETS, PEOPLE, AND MEMORIES — Use a treasured photo and optional name to create a custom portrait-inspired suncatcher for a dog, cat, couple, family member, or loved one. Review your personalization details carefully before placing the order so the requested photo and text can be used for your design."
+  ],
+  "product_description": "Create a personalized stained glass suncatcher from a meaningful photo. This round glass window hanging can feature a pet, couple, family member, or portrait-inspired design with an optional custom name. A hanging chain and gift box are included. Select the size that suits your space, then provide the photo and personalization details required for your custom design. This draft does not state a processing time, care instructions, or price because those details still need verification.",
+  "search_terms": "custom glass suncatcher photo window hanging personalized pet portrait dog cat memorial keepsake couple wedding anniversary family gift stained glass decor sun catcher indoor chain ornament window art home accent",
+  "image_plan": {
+    "main_image": "Use a supplier-provided real product image on a pure white background; manually verify image compliance before upload.",
+    "secondary_images": ["Photo-to-design customization steps", "Pet portrait example", "Couple or wedding example", "Glass, included chain, and gift-box contents", "Size-variation chart after inch conversions are verified"]
+  },
+  "template_validation": {"template_read": true, "dianxiaomi_validation": "Not run; no current Dianxiaomi category template was requested."},
+  "human_todos": ["Confirm brand and final variation labels.", "Confirm photo upload and proofing workflow before publishing the personalization instructions.", "Provide pricing inputs when a selling-price recommendation is needed.", "Manually confirm Amazon category, product ID, image review, and final save/submit steps."]
+}

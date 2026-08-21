@@ -1,0 +1,14 @@
+{
+  "sku": "",
+  "fact_version": 1,
+  "product_name": "",
+  "dimensions_cm": {"length": null, "width": null, "height": null},
+  "materials": [],
+  "colors": [],
+  "supported_customization": [],
+  "backing_options": [],
+  "approved_english_copy": [],
+  "reference_assets": [],
+  "obsolete_image_paths": [],
+  "source": "user-confirmed product facts"
+}

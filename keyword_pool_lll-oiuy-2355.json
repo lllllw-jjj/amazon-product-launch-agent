@@ -1,0 +1,88 @@
+{
+  "product_name": "Heart-Shaped Glass Hanging Ornament",
+  "sku": "lll-oiuy-2355",
+  "target_market": "US",
+  "compiled_on": "2026-08-15",
+  "product_facts": [
+    "User-confirmed material: glass.",
+    "Visible product form: heart-shaped hanging ornament with a ribbon.",
+    "Personalization, engraving, exact size, pack count, color, and packaging remain unconfirmed for the US offer."
+  ],
+  "data_sources": [
+    "SellerSprite keyword miner: US, 2026-06 and 2026-07.",
+    "SellerSprite competitor traffic: B0H3KQSCF3 and B0DQGRS839, US, queried 2026-08-15.",
+    "Sif keyword-root trends: US, data through 2026-08-14; current off-season values were incomplete, so it is not sufficient to validate a primary keyword."
+  ],
+  "core_terms": [
+    "glass heart ornament",
+    "heart shaped glass ornament",
+    "glass heart ornaments"
+  ],
+  "expanded_candidates": [
+    "glass heart ornament", "heart shaped glass ornament", "glass heart ornaments", "heart glass ornament",
+    "glass ornament with ribbon", "heart hanging ornament", "personalized glass ornament", "custom glass ornament",
+    "personalized heart ornament", "custom heart ornament", "custom hanging heart decor", "ornament keepsake"
+  ],
+  "competitor_candidates": [
+    "personalized wedding gifts", "ornament keepsake", "personalized glass ornaments", "anniversary ornament personalized",
+    "personalized couple ornament", "wedding ornament", "engagement ornament", "couples ornament"
+  ],
+  "candidate_pool": [
+    {"keyword":"glass heart ornament","tier":"core","status":"approved","evidence":"Exact material and shape match. SellerSprite 2026-06: 5,382 products, $0.40 mean bid, 25.63% Top-3 click share; Sif trend shows strong Christmas-season peaks but incomplete current values.","note":"Recommended primary-keyword candidate; requires user confirmation before final Listing allocation."},
+    {"keyword":"heart shaped glass ornaments","tier":"core","status":"approved","evidence":"Exact material and form match. SellerSprite 2026-06: 5,422 products, $1.02 mean bid, 23.98% Top-3 click share.","note":"Plural structural synonym."},
+    {"keyword":"glass heart ornaments","tier":"core","status":"approved","evidence":"Exact material and form match. SellerSprite 2026-06: 7,096 products, $0.52 mean bid, 28.56% Top-3 click share.","note":"Broad structural synonym."},
+    {"keyword":"heart glass ornament","tier":"secondary","status":"approved","evidence":"Exact material and form match. SellerSprite 2026-06: 2,995 products, $0.81 mean bid, 40.74% Top-3 click share.","note":"Use as a secondary synonym."},
+    {"keyword":"glass heart ornaments for christmas tree","tier":"secondary","status":"approved","evidence":"Exact product form plus seasonal use. SellerSprite 2026-06: 2,263 products and 25.81% Top-3 click share.","note":"Seasonal; use only for a Christmas design or variation."},
+    {"keyword":"glass heart christmas ornaments","tier":"secondary","status":"approved","evidence":"Exact material/form plus seasonal use. SellerSprite 2026-06: 3,740 products and 29.03% Top-3 click share.","note":"Seasonal; use only for a Christmas design or variation."},
+    {"keyword":"glass heart ornaments for valentine tree","tier":"secondary","status":"approved","evidence":"Exact product form plus Valentine's Day use. SellerSprite 2026-06: 101 products and 16.68% Top-3 click share.","note":"Use only for a Valentine's Day design or variation."},
+    {"keyword":"ornament keepsake","tier":"secondary","status":"conditional","evidence":"Competitor B0H3KQSCF3 receives natural traffic for this phrase.","note":"Confirm the intended keepsake positioning before use."},
+    {"keyword":"wedding ornament","tier":"secondary","status":"conditional","evidence":"Competitor traffic signal. SellerSprite 2026-07: 1,877 searches, 7.24% purchase rate, $1.14 mean bid, 49,744 products.","note":"Use only if the US offer supports wedding designs or personalization."},
+    {"keyword":"wedding ornament 2026","tier":"secondary","status":"conditional","evidence":"Competitor traffic signal. SellerSprite 2026-07: 2,994 searches, 1.09% purchase rate, $1.10 mean bid, 1,238 products.","note":"Year-sensitive; activate only for the corresponding wedding-year design."},
+    {"keyword":"engagement ornament","tier":"secondary","status":"conditional","evidence":"SellerSprite 2026-07: 2,251 searches, 11.86% purchase rate, $1.22 mean bid, 4,501 products.","note":"Use only if engagement wording/design is offered."},
+    {"keyword":"personalized wedding ornament","tier":"long_tail","status":"conditional","evidence":"Competitor B0H3KQSCF3 ranks organically for the phrase; SellerSprite 2026-06 returned 16,580 products and $1.20 mean bid.","note":"Personalization must be confirmed before use."},
+    {"keyword":"personalized glass ornament","tier":"long_tail","status":"conditional","evidence":"Competitor B0H3KQSCF3 ranks organically for this phrase; Sif found small, seasonal demand with incomplete current values.","note":"Personalization must be confirmed before use."},
+    {"keyword":"personalized glass ornaments","tier":"long_tail","status":"conditional","evidence":"Competitor B0H3KQSCF3 ranks organically for this phrase.","note":"Personalization must be confirmed before use."},
+    {"keyword":"personalized couple ornament","tier":"long_tail","status":"conditional","evidence":"Competitor B0H3KQSCF3 ranks organically for this phrase.","note":"Use only for couple-name or couple-date customization."},
+    {"keyword":"anniversary ornament personalized","tier":"long_tail","status":"conditional","evidence":"Competitor B0H3KQSCF3 ranks organically for this phrase.","note":"Use only for anniversary-specific customizable designs."},
+    {"keyword":"anniversary ornament gifts","tier":"long_tail","status":"conditional","evidence":"Competitor B0DQGRS839 ranks organically for this phrase.","note":"Confirm intended anniversary-gift positioning."},
+    {"keyword":"couples ornament","tier":"long_tail","status":"conditional","evidence":"Competitor B0DQGRS839 ranks organically for this phrase.","note":"Use only when the design and customization target couples."},
+    {"keyword":"custom glass wedding ornament","tier":"long_tail","status":"conditional","evidence":"Competitor B0H3KQSCF3 ranks organically for an adjacent year-specific phrase.","note":"Personalization and wedding design must be confirmed first."},
+    {"keyword":"glass ornament with ribbon","tier":"supplemental","status":"approved","evidence":"Visible product construction: hanging ribbon.","note":"No quantitative validation yet."},
+    {"keyword":"heart hanging ornament","tier":"supplemental","status":"approved","evidence":"Visible heart-shaped hanging form.","note":"No quantitative validation yet."},
+    {"keyword":"beveled glass heart ornament","tier":"supplemental","status":"conditional","evidence":"Faceted edge is visible in the supplied images.","note":"Confirm that this is an actual beveled glass edge, not only a photographic effect."}
+  ],
+  "excluded_terms": [
+    {"keyword":"crystal ornament","reason":"Material is confirmed as glass; do not imply crystal."},
+    {"keyword":"mercury glass heart ornament","reason":"Mercury-glass finish is unconfirmed."},
+    {"keyword":"blown glass heart ornament","reason":"Blown-glass manufacturing is unconfirmed."},
+    {"keyword":"sea glass ornament","reason":"Product material/finish does not support sea-glass intent."},
+    {"keyword":"red glass heart ornament","reason":"Red color is unconfirmed."},
+    {"keyword":"sublimation ornament blanks glass","reason":"A consumer-finished ornament is not confirmed as a blank/craft substrate."}
+  ],
+  "primary_keyword_comparison": [
+    {"keyword":"glass heart ornament","fit":"Exact material, shape, and product type; lowest recorded reference bid among the three core candidates.","decision":"recommended for confirmation"},
+    {"keyword":"heart shaped glass ornaments","fit":"Exact match but plural and a higher recorded reference bid.","decision":"secondary core candidate"},
+    {"keyword":"glass heart ornaments","fit":"Exact match but broader and with more returned products.","decision":"secondary core candidate"}
+  ],
+  "selected_primary_keyword": "glass heart ornament",
+  "primary_keyword_confirmation": "confirmed_by_user",
+  "final_keyword_tiers": {
+    "core": ["glass heart ornament", "heart shaped glass ornament", "glass heart ornaments"],
+    "secondary": ["heart glass ornament", "glass ornament with ribbon", "heart hanging ornament"],
+    "long_tail": ["personalized glass ornament", "personalized glass ornaments", "personalized heart ornament", "custom glass ornament", "custom heart ornament", "custom hanging heart decor", "ornament keepsake"],
+    "supplemental": ["wedding ornament", "engagement ornament", "anniversary ornament gifts", "couples ornament"]
+  },
+  "listing_allocation": {
+    "title": ["glass heart ornament", "heart shaped glass ornament"],
+    "bullet_points": ["glass heart ornaments", "glass ornament with ribbon"],
+    "description_or_a_plus": ["heart hanging ornament", "Christmas and wedding terms only for supported designs"],
+    "backend_search_terms": ["uncovered approved synonyms only; exclude any crystal, mercury-glass, blown-glass, sea-glass, color, or blank-craft terms"],
+    "initial_ppc_test": ["glass heart ornament", "heart shaped glass ornaments", "glass heart ornaments", "heart glass ornament", "glass heart ornaments for christmas tree only for a Christmas variation"]
+  },
+  "data_gaps": [
+    "Sif and SellerSprite did not both return complete current quantitative demand data for the exact core terms; do not treat volume, conversion, or score rankings as cross-validated.",
+    "Confirm whether the US offer provides personalization/engraving before activating personalized, wedding, couple, engagement, or anniversary terms.",
+    "Confirm size, pack count, ribbon material, edge construction, and seasonal design variants before Listing copy or PPC activation.",
+    "Confirm the primary keyword before preparing a final Listing."
+  ]
+}

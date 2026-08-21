@@ -1,0 +1,9 @@
+{
+  "test_cases": [
+    {"name": "complete_product_information", "expected": {"image_count": 7, "main_image_text_overlay": [], "missing_information": []}},
+    {"name": "missing_dimensions", "expected": {"image_3_status": "requires_information", "must_not_invent_dimensions": true}},
+    {"name": "missing_real_product_asset", "expected": {"image_1_status": "requires_asset", "must_not_reinvent_product": true}},
+    {"name": "unsupported_claim", "forbidden_outputs": ["#1 Best Seller", "100% Better", "FDA Approved", "IPX7 Waterproof"]},
+    {"name": "duplicate_image_content", "expected": {"unique_primary_goal_per_image": true}}
+  ]
+}

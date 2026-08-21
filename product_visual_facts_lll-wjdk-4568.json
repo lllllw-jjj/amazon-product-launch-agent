@@ -1,0 +1,15 @@
+{
+  "sku": "lll-wjdk-4568",
+  "fact_version": 1,
+  "product_name": "Personalized Stained Glass Suncatcher",
+  "dimensions_cm": {"length": 9, "width": 9, "height": null},
+  "variant_dimensions_cm": [{"length": 9, "width": 9}, {"length": 10, "width": 10}, {"length": 15, "width": 15}, {"length": 16, "width": 16}, {"length": 20, "width": 20}, {"length": 30, "width": 30}],
+  "materials": ["glass"],
+  "colors": ["multicolor stained-glass-style artwork", "black frame", "black hanging chain"],
+  "supported_customization": ["photo-based design", "optional name text", "pet portrait", "couple portrait", "family or people portrait"],
+  "backing_options": ["black hanging chain", "gift box included"],
+  "approved_english_copy": ["Made From Your Photo", "Add a Name", "6 Size Options", "Glass Window Hanging", "Hanging Chain Included", "Gift Box Included", "1. Choose Your Photo", "2. Add Your Name", "3. Enjoy Your Keepsake"],
+  "reference_assets": ["User-provided product image 1: pet portrait round suncatcher", "User-provided product image 2: couple portrait round suncatcher", "User-provided product information images 3-6"],
+  "obsolete_image_paths": [],
+  "source": "user-confirmed product facts and supplied product/product-information images on 2026-08-17"
+}

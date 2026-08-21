@@ -1,0 +1,15 @@
+{
+  "sku": "",
+  "fact_version": 1,
+  "target_market": "US",
+  "english_copy_scope": ["usage scene", "product detail", "customization option"],
+  "image_plan": [
+    {"image_no": 1, "image_type": "Main Image", "text_required": false, "english_copy_exact": [], "facts_shown": [], "generation_method": "", "required_assets": [], "negative_constraints": ["No overlay text", "No props", "Pure white RGB 255,255,255"], "status": "requires_information"},
+    {"image_no": 2, "image_type": "Customization", "text_required": true, "english_copy_exact": [], "facts_shown": [], "generation_method": "", "required_assets": [], "negative_constraints": ["Use supported customization only"], "status": "requires_information"},
+    {"image_no": 3, "image_type": "Dimensions", "text_required": true, "english_copy_exact": [], "dimension_values_cm": {"length": null, "width": null, "height": null}, "facts_shown": [], "generation_method": "", "required_assets": [], "negative_constraints": ["Use only canonical dimensions"], "status": "requires_information"},
+    {"image_no": 4, "image_type": "Product Detail", "text_required": true, "english_copy_exact": [], "facts_shown": [], "generation_method": "", "required_assets": [], "negative_constraints": ["No unsupported material or construction claim"], "status": "requires_information"},
+    {"image_no": 5, "image_type": "Usage Scene", "text_required": true, "english_copy_exact": [], "facts_shown": [], "generation_method": "", "required_assets": [], "negative_constraints": ["Do not alter product appearance"], "status": "requires_information"},
+    {"image_no": 6, "image_type": "Backing/Options", "text_required": true, "english_copy_exact": [], "facts_shown": [], "generation_method": "", "required_assets": [], "negative_constraints": ["Show confirmed options only"], "status": "requires_information"},
+    {"image_no": 7, "image_type": "Ordering/Usage", "text_required": true, "english_copy_exact": [], "facts_shown": [], "generation_method": "", "required_assets": [], "negative_constraints": ["Do not invent workflow or package contents"], "status": "requires_information"}
+  ]
+}

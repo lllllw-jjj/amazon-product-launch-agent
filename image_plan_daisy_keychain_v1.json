@@ -1,0 +1,14 @@
+{
+  "product_name": "Daisy keychain",
+  "sku": "lll-0000-8888",
+  "fact_version": 1,
+  "images": [
+    {"image_no":1,"image_type":"Main image","english_copy_exact":[],"facts_shown":["daisy keychain","name strap","key ring","beads"],"generation_method":"AI render from user reference","required_assets":["user reference images"],"negative_constraints":["pure white background","no text","no watermark","one product family only"]},
+    {"image_no":2,"image_type":"Customization","english_copy_exact":["PERSONALIZE YOUR NAME","Choose Your Color"],"facts_shown":["custom name","five confirmed colors"],"generation_method":"AI compositing from user reference","required_assets":["user reference images"],"negative_constraints":["no supplier brand","no unsupported fonts or claims"]},
+    {"image_no":3,"image_type":"Dimensions","english_copy_exact":["Exact dimensions pending"],"facts_shown":["dimension data unavailable"],"generation_method":"AI placeholder infographic","required_assets":["user reference images"],"negative_constraints":["no invented measurements"],"dimension_values_cm":{}},
+    {"image_no":4,"image_type":"Product detail","english_copy_exact":["Daisy Detail","Name Strap and Key Ring"],"facts_shown":["daisy decoration","name strap","metal key ring","beads"],"generation_method":"AI close-up from user reference","required_assets":["user reference images"],"negative_constraints":["do not label unconfirmed materials"]},
+    {"image_no":5,"image_type":"Usage scene","english_copy_exact":["A Personal Touch for Every Occasion"],"facts_shown":["gift and everyday carry direction"],"generation_method":"AI lifestyle scene from user reference","required_assets":["user reference images"],"negative_constraints":["no unsupported performance claims","no extra product variants"]},
+    {"image_no":6,"image_type":"Backing/options","english_copy_exact":["5 Color Options","Black  Green  Grey  Pink  Brown"],"facts_shown":["five confirmed colors"],"generation_method":"AI lineup from user reference","required_assets":["user reference images"],"negative_constraints":["lock color mapping","no supplier watermark"]},
+    {"image_no":7,"image_type":"Ordering/usage","english_copy_exact":["1. Choose a Color","2. Enter a Name","3. Gift or Carry"],"facts_shown":["custom name option","gift direction"],"generation_method":"AI infographic from user reference","required_assets":["user reference images"],"negative_constraints":["no unconfirmed turnaround time","no package quantity claim"]}
+  ]
+}

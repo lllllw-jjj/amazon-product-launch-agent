@@ -1,0 +1,14 @@
+{
+  "sku": "lll-wert-8798",
+  "fact_version": 1,
+  "target_market": "US",
+  "image_plan": [
+    {"image_no":1,"image_type":"Main Image","english_copy_exact":[],"facts_shown":["black metal","HOME SWEET HOME","11 hooks"],"status":"ready"},
+    {"image_no":2,"image_type":"Customization","english_copy_exact":["HOME SWEET HOME"],"facts_shown":["design style"],"status":"ready"},
+    {"image_no":3,"image_type":"Dimensions","english_copy_exact":["30.47 cm / 12 in"],"facts_shown":["confirmed width"],"status":"ready"},
+    {"image_no":4,"image_type":"Product Detail","english_copy_exact":["METAL KEY HOLDER"],"facts_shown":["metal","11 hooks"],"status":"ready"},
+    {"image_no":5,"image_type":"Usage Scene","english_copy_exact":[],"facts_shown":["entryway use"],"status":"ready"},
+    {"image_no":6,"image_type":"Backing/Options","english_copy_exact":["SCREW INSTALLATION"],"facts_shown":["screw installation"],"status":"ready"},
+    {"image_no":7,"image_type":"Ordering/Usage","english_copy_exact":["11 HOOKS"],"facts_shown":["11 hooks"],"status":"ready"}
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "verification_status": "Draft — Needs Verification",
+  "product_identity": {
+    "sku": "lll-oiuy-2355",
+    "brand": "Pending confirmation",
+    "product_name": "Personalized Glass Heart Ornament",
+    "marketplace": "Amazon US"
+  },
+  "confirmed_product_facts": [
+    "Material: glass.",
+    "Shape: heart-shaped hanging ornament with a ribbon.",
+    "Size: 70 mm wide by 70 mm high.",
+    "Customization is supported for the customizable version.",
+    "Product-image evidence: user-provided supplier images; used only to confirm visible heart form and hanging construction."
+  ],
+  "unverified_claims": [
+    "Brand", "pack count", "ribbon material", "edge construction", "color options", "packaging contents", "personalization method", "price and cost inputs"
+  ],
+  "primary_keyword": "glass heart ornament",
+  "keyword_gate": {
+    "keyword_pool_path": "keyword_pool_lll-oiuy-2355.json",
+    "keyword_pool_saved": true,
+    "primary_keyword_confirmed": true,
+    "keyword_allocation_completed": true
+  },
+  "pricing": {
+    "currency": "Pending confirmation",
+    "purchase_price_per_unit": null,
+    "procurement_shipping_per_unit": null,
+    "international_shipping_per_unit": null,
+    "target_profit_margin": null,
+    "amazon_referral_fee_rate": 0.15,
+    "procurement_total_per_unit": null,
+    "landed_cost_per_unit": null,
+    "recommended_selling_price": null,
+    "selling_price_range_30_to_50_margin": {"minimum": null, "maximum": null},
+    "calculation_status": "Pending cost inputs; price calculation intentionally not performed.",
+    "excluded_costs_note": "No purchase, shipping, currency, or target-margin inputs were provided."
+  },
+  "title": "Personalized Glass Heart Ornament, 70 mm Custom Hanging Keepsake",
+  "subtitle": "A 70 mm heart-shaped glass hanging ornament with custom details for meaningful moments, display, and gifting.",
+  "bullet_points": [
+    "CUSTOM PERSONALIZATION: Create a glass heart ornament that feels personal by adding your chosen custom details. The heart-shaped hanging design turns a simple message into a display piece for a tree, window, or gift presentation. Review your entered personalization carefully before placing the order, because custom text is made specifically for you.",
+    "HEART-SHAPED HANGING DESIGN: This 70 mm glass ornament features a heart silhouette and a ribbon for hanging. Use it as a small decorative accent wherever a hanging ornament suits your celebration or display. Its simple shape gives custom wording a clear focal point without adding unsupported seasonal, color, or finish claims.",
+    "GLASS WITH A COMPACT 70 MM SIZE: Made of glass and measuring 70 mm wide by 70 mm high, this ornament brings a polished heart shape to your display. Its compact size makes it easy to place among other decor while keeping your personalized message visible and easy to appreciate.",
+    "FOR CELEBRATIONS AND THOUGHTFUL GIFTING: Personalize this hanging heart ornament for a meaningful occasion, a shared milestone, or a message for someone special. Its simple glass form works as a small display accent after the moment has passed. Choose the custom details that match the recipient, occasion, and your preferred wording.",
+    "CUSTOM DETAILS YOU CHOOSE: Add custom information to create a version suited to your chosen occasion. Enter text exactly as you want it to appear and check spelling, dates, and punctuation before submitting. This personalized glass heart ornament offers a simple way to turn a personal note into a hanging keepsake."
+  ],
+  "product_description": "Bring a personal message to life with this personalized glass heart ornament. Designed as a heart-shaped hanging keepsake, it measures 70 mm wide by 70 mm high and includes a ribbon for display. Add the custom details you choose to create a small piece that feels connected to a celebration, a shared milestone, or a thoughtful gift.\n\nThe clean glass heart provides a simple setting for your personalization. Hang it from a tree, decorative branch, wall hook, window display, or gift presentation to keep your message in view. Its compact profile adds a meaningful accent without taking over your space, allowing the heart shape and your chosen details to remain the focus.\n\nThis customizable ornament can be prepared with the information supplied for your order. Please enter your requested wording exactly as you want it to appear, then review spelling, capitalization, dates, and punctuation before submitting. A careful review helps make sure the custom version reflects your intended message.\n\nWhether you are marking an occasion, sharing a sentiment, or creating a personal display piece, this glass heart ornament offers a straightforward way to turn custom details into a hanging keepsake. The 70 mm size, heart-shaped form, glass construction, and ribbon-hanging design make it easy to incorporate into a display that feels personal to you or the recipient, for everyday viewing or a special moment.",
+  "search_terms": "heart shaped glass ornament glass heart ornaments heart glass ornament personalized glass ornament custom glass heart ornament heart hanging ornament keepsake personalized heart ornament glass ornament with ribbon custom hanging heart decor",
+  "image_plan": {
+    "main_image": "Use a verified photograph of the actual 70 mm customizable glass heart ornament on a pure white background; employee review required.",
+    "secondary_images": [
+      "Show the 70 mm width and height with a clear measurement graphic.",
+      "Show a real sample of the supported personalization output.",
+      "Show the ornament hanging to demonstrate the visible ribbon construction."
+    ]
+  },
+  "template_validation": {
+    "template_read": true,
+    "dianxiaomi_validation": "Not run: no Listing JSON or draft-fill authorization requested."
+  },
+  "human_todos": [
+    "Confirm brand, pack count, ribbon material, personalization method, edge construction, color options, packaging contents, and actual product samples.",
+    "Provide purchase price, procurement shipping, international shipping, currency, and target profit margin before setting price.",
+    "Employee must select category, product ID, conduct image review, and save or submit manually."
+  ]
+}

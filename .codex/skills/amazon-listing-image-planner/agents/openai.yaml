@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Listing Image Planner"
+  short_description: "Plan compliant Amazon listing images and AI prompts."
+  default_prompt: "Use $amazon-listing-image-planner to plan compliant Amazon US listing images from my verified product facts and assets."

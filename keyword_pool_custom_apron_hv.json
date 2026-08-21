@@ -1,0 +1,218 @@
+{
+  "product_name": "Custom Water-Resistant Polyester Apron (H-Back / Halter)",
+  "sku": "lll-oooo-8888",
+  "target_market": "US",
+  "data_period": "Sif: trailing 30 days through 2026-08-17; SellerSprite: snapshot queried 2026-08-18",
+  "data_sources": [
+    "User-confirmed product facts",
+    "Sif competitor keyword signals for ASIN B0FR5GM5FP",
+    "SellerSprite keyword miner, Amazon US",
+    "Competitor ASINs: B0FR5GM5FP, B0DJVS76S4, B0B8XK1YK6, B0GL3SMMR2, B0GGRZLPSY"
+  ],
+  "image_evidence": {
+    "source": "user-provided product images",
+    "images": [
+      {
+        "file": "C:/Users/Administrator/AppData/Roaming/LarkShell/sdk_storage/de8153f0c912bcef354760c905cbc81f/resources/images/img_v3_0214m_0eb81d0c-5414-443a-9224-94267ba47cbg.jpg",
+        "visible_features": ["black bib apron", "H-back shoulder straps", "brown shoulder straps attached with visible metal snap buttons", "large front pocket area", "small front brand patch"]
+      },
+      {
+        "file": "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-016a297e-42ca-4357-9ee6-4b1c690ba0d3.png",
+        "visible_features": ["black bib apron", "halter-style shoulder strap", "single vertical shoulder adjustment strap with visible metal snap buttons", "large front pocket area", "waist ties visible from the rear", "image annotation indicates approximately 73 cm garment length"]
+      },
+      {
+        "file": "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-e0f96aaf-0aab-4be1-b5cd-271d10fb3549.png",
+        "visible_features": ["H-back variant", "black, dark coffee, khaki, light coffee, and green color images", "care annotations for hang drying, no bleach, a 30 C maximum wash temperature, and an iron-temperature instruction requiring clarification"]
+      },
+      {
+        "file": "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-caba2d27-1d7c-4c1f-b8d1-7939494ef0f0.png",
+        "visible_features": ["bright orange, navy, dark gray, and black color images", "H-back variant shown on male and female models", "printing-effect display heading"]
+      }
+    ],
+    "not_inferred_from_image": [
+      "material composition",
+      "water or oil resistance performance",
+      "garment dimensions",
+      "pocket count or internal pocket construction",
+      "available variants or colors"
+    ]
+  },
+  "confirmed_product_facts": {
+    "material": "Polyester",
+    "confirmation_date": "2026-08-18"
+  },
+  "confirmed_h_back_color_variants": ["dark coffee", "khaki", "light coffee", "green", "bright orange", "navy", "dark gray", "black"],
+  "core_terms": [
+    "custom apron",
+    "personalized apron",
+    "custom apron with logo",
+    "water resistant apron"
+  ],
+  "expanded_candidates": [
+    "custom apron", "personalized apron", "custom aprons", "custom apron with logo",
+    "personalized apron with photo", "custom logo apron", "personalized chef apron",
+    "custom cooking apron", "custom kitchen apron", "custom work apron", "custom staff apron",
+    "water resistant apron", "water repellent apron", "waterproof apron", "oil resistant apron",
+    "stain resistant apron", "apron with pockets", "adjustable apron", "H back apron",
+    "cross back apron", "halter apron", "snap button apron", "adjustable shoulder apron",
+    "apron for men", "apron for women", "chef apron", "kitchen apron", "grilling apron",
+    "bbq apron", "barista apron", "baking apron", "restaurant apron", "cafe apron",
+    "team apron", "event staff apron", "company logo apron", "personalized gift apron"
+  ],
+  "competitor_candidates": [
+    "custom apron", "personalized apron", "custom aprons", "custom aprons with logo",
+    "personalized aprons for men", "custom aprons for men", "custom aprons for women",
+    "chef apron", "kitchen aprons for men", "grill apron", "bbq apron", "apron with pockets"
+  ],
+  "candidate_pool": [
+    {
+      "keyword": "custom apron",
+      "source": ["Sif", "SellerSprite", "competitor reverse lookup"],
+      "search_volume": {"sif": 9934, "sellersprite": 12106},
+      "cpc": {"sif_median_usd": 0.65, "sellersprite_bid_usd": 1.74},
+      "competition_note": "Highly relevant. Sif shows 44% Top-3 click concentration; SellerSprite reports 4,746 competing products.",
+      "relevance_score_0_100": 100,
+      "volume_score_0_100": null,
+      "purchase_intent_score_0_100": null,
+      "competition_score_0_100": null,
+      "ppc_cost_score_0_100": null,
+      "keyword_score_0_100": null,
+      "screening_status": "primary_candidate",
+      "screening_note": "Best exact match for an apron customized with image, logo, and text. Quantitative evidence cross-validated; no composite score until consistent intent and competition scoring is completed."
+    },
+    {
+      "keyword": "personalized apron",
+      "source": ["Sif", "SellerSprite", "competitor reverse lookup"],
+      "search_volume": {"sif": 2959, "sellersprite": 2728},
+      "cpc": {"sellersprite_bid_usd": 1.59},
+      "competition_note": "Exact customization intent, but Sif shows recent volatility for the reference competitor; SellerSprite reports 3,901 competing products.",
+      "relevance_score_0_100": 100,
+      "volume_score_0_100": null,
+      "purchase_intent_score_0_100": null,
+      "competition_score_0_100": null,
+      "ppc_cost_score_0_100": null,
+      "keyword_score_0_100": null,
+      "screening_status": "primary_candidate",
+      "screening_note": "Use as the main alternative to custom apron; do not infer its lower volume as a weaker purchase intent."
+    },
+    {
+      "keyword": "custom aprons",
+      "source": ["Sif", "SellerSprite", "competitor reverse lookup"],
+      "search_volume": {"sif": 2272, "sellersprite": 2135},
+      "cpc": {"sif_median_usd": 1.0, "sellersprite_bid_usd": 1.66},
+      "competition_note": "Plural variant of the core term. SellerSprite reports 4,875 competing products.",
+      "relevance_score_0_100": 98,
+      "volume_score_0_100": null,
+      "purchase_intent_score_0_100": null,
+      "competition_score_0_100": null,
+      "ppc_cost_score_0_100": null,
+      "keyword_score_0_100": null,
+      "screening_status": "secondary_candidate",
+      "screening_note": "Retain for PPC test and natural indexing; avoid wasting title space if the singular core term is already used."
+    },
+    {
+      "keyword": "custom aprons with logo",
+      "source": ["Sif", "SellerSprite", "competitor reverse lookup"],
+      "search_volume": {"sif": 1323, "sellersprite": 1169},
+      "cpc": {"sif_median_usd": 0.81, "sellersprite_bid_usd": 1.31},
+      "competition_note": "Strong commercial fit for confirmed logo customization; SellerSprite reports 739 competing products.",
+      "relevance_score_0_100": 100,
+      "volume_score_0_100": null,
+      "purchase_intent_score_0_100": null,
+      "competition_score_0_100": null,
+      "ppc_cost_score_0_100": null,
+      "keyword_score_0_100": null,
+      "screening_status": "secondary_candidate",
+      "screening_note": "High-intent B2B/team-customization term. Cross-validated quantitative demand; retain despite lower volume."
+    },
+    {
+      "keyword": "water resistant apron",
+      "source": ["SellerSprite", "user-confirmed product facts"],
+      "search_volume": {"sellersprite": 1167},
+      "cpc": {"sellersprite_bid_usd": 0.44},
+      "competition_note": "Relevant performance descriptor; SellerSprite reports 5,516 competing products.",
+      "relevance_score_0_100": 92,
+      "volume_score_0_100": null,
+      "purchase_intent_score_0_100": null,
+      "competition_score_0_100": null,
+      "ppc_cost_score_0_100": null,
+      "keyword_score_0_100": null,
+      "screening_status": "secondary_candidate_not_cross_validated",
+      "screening_note": "Use only after product performance verification. No Sif quantitative cross-validation was obtained."
+    },
+    {
+      "keyword": "waterproof apron",
+      "source": ["SellerSprite", "user-confirmed product facts"],
+      "search_volume": {"sellersprite": 16546},
+      "cpc": {"sellersprite_bid_usd": 2.54},
+      "competition_note": "Broad high-demand term with 9,238 competing products; it may imply a stronger protection claim than the evidence supports.",
+      "relevance_score_0_100": null,
+      "volume_score_0_100": null,
+      "purchase_intent_score_0_100": null,
+      "competition_score_0_100": null,
+      "ppc_cost_score_0_100": null,
+      "keyword_score_0_100": null,
+      "screening_status": "hold_for_verification",
+      "screening_note": "Do not use in Listing or PPC until waterproof-performance evidence is verified and Sif data is cross-validated."
+    },
+    {
+      "keyword": "apron with pockets",
+      "source": ["SellerSprite"],
+      "search_volume": {"sellersprite": 15316},
+      "cpc": {"sellersprite_bid_usd": 0.87},
+      "competition_note": "Only applicable if the selected variant has confirmed pockets; SellerSprite reports 15,248 competing products.",
+      "relevance_score_0_100": null,
+      "volume_score_0_100": null,
+      "purchase_intent_score_0_100": null,
+      "competition_score_0_100": null,
+      "ppc_cost_score_0_100": null,
+      "keyword_score_0_100": null,
+      "screening_status": "hold_for_product_confirmation",
+      "screening_note": "Pocket configuration has not been confirmed for this product."
+    }
+  ],
+  "primary_keyword_comparison": [
+    {
+      "keyword": "custom apron",
+      "product_fit": "exact",
+      "quantitative_evidence": "Cross-validated: Sif 9,934; SellerSprite 12,106.",
+      "decision": "recommended_pending_user_confirmation"
+    },
+    {
+      "keyword": "personalized apron",
+      "product_fit": "exact",
+      "quantitative_evidence": "Cross-validated: Sif 2,959; SellerSprite 2,728.",
+      "decision": "strong_alternative"
+    },
+    {
+      "keyword": "custom aprons with logo",
+      "product_fit": "exact for logo orders",
+      "quantitative_evidence": "Cross-validated: Sif 1,323; SellerSprite 1,169.",
+      "decision": "secondary_high_intent"
+    }
+  ],
+  "selected_primary_keyword": "custom apron",
+  "primary_keyword_confirmation": "confirmed_by_user",
+  "final_keyword_tiers": {
+    "core": ["custom apron", "personalized apron", "custom aprons with logo"],
+    "secondary": ["custom aprons", "custom logo apron", "personalized chef apron", "custom cooking apron", "custom kitchen apron", "water resistant apron", "H back apron", "halter apron", "adjustable apron", "snap button apron"],
+    "long_tail": ["personalized apron with photo", "custom aprons for men", "custom aprons for women", "custom staff apron", "company logo apron", "team apron", "restaurant apron", "cafe apron", "barista apron", "baking apron", "grilling apron", "bbq apron"],
+    "supplemental": ["oil resistant apron", "stain resistant apron", "water repellent apron", "adjustable shoulder apron", "event staff apron", "custom work apron", "chef apron", "kitchen apron"]
+  },
+  "listing_allocation": {
+    "title": ["custom apron", "water resistant apron", "H back apron", "halter apron"],
+    "bullet_points": ["personalized apron", "custom aprons with logo", "adjustable apron", "snap button apron", "custom staff apron", "team apron"],
+    "description_or_a_plus": ["custom cooking apron", "custom kitchen apron", "restaurant apron", "barista apron", "baking apron", "grilling apron", "bbq apron"],
+    "backend_search_terms": ["photo text apron", "custom logo apron", "water resistant apron", "work apron", "staff apron", "team uniform apron"],
+    "initial_ppc_test": ["custom apron", "personalized apron", "custom aprons", "custom aprons with logo"]
+  },
+  "data_gaps": [
+    "No explicit project SKU or final product name; no final Listing allocation is authorized.",
+    "User-provided images confirm black H-back and halter variants, front pocket areas, and metal snap-button adjustment details; product photos for all color variants remain needed.",
+    "The image's iron-temperature instruction is ambiguous and must be confirmed before customer-facing care instructions are used.",
+    "Sif's market-level niche-evaluation endpoint is unavailable in the configured tool set, so phrase-level competition analysis has not been completed.",
+    "Performance terms such as waterproof, oil resistant, and stain resistant require test or supplier evidence before customer-facing use.",
+    "All terms beyond the four cross-validated customization terms are provisional and require quantitative cross-validation before primary-keyword selection or final Listing allocation."
+  ],
+  "next_update_inputs": ["explicit project SKU/product name", "product photos", "performance-test evidence", "Search Term Report", "PPC performance", "new competitors", "search trends"]
+}

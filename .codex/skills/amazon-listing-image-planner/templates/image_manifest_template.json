@@ -1,0 +1,13 @@
+{
+  "sku": "",
+  "fact_version": 1,
+  "images": [
+    {"image_no": 1, "image_type": "Main Image", "output_path": "", "canvas_px": [1600, 1600], "overlay_text": [], "english_copy_exact": [], "dimension_values_cm": {}, "generation_method": "", "status": "manual_review"},
+    {"image_no": 2, "image_type": "Customization", "output_path": "", "canvas_px": [1600, 1600], "overlay_text": [], "english_copy_exact": [], "dimension_values_cm": {}, "generation_method": "", "status": "manual_review"},
+    {"image_no": 3, "image_type": "Dimensions", "output_path": "", "canvas_px": [1600, 1600], "overlay_text": [], "english_copy_exact": [], "dimension_values_cm": {"length": null, "width": null, "height": null}, "generation_method": "", "status": "manual_review"},
+    {"image_no": 4, "image_type": "Product Detail", "output_path": "", "canvas_px": [1600, 1600], "overlay_text": [], "english_copy_exact": [], "dimension_values_cm": {}, "generation_method": "", "status": "manual_review"},
+    {"image_no": 5, "image_type": "Usage Scene", "output_path": "", "canvas_px": [1600, 1600], "overlay_text": [], "english_copy_exact": [], "dimension_values_cm": {}, "generation_method": "", "status": "manual_review"},
+    {"image_no": 6, "image_type": "Backing/Options", "output_path": "", "canvas_px": [1600, 1600], "overlay_text": [], "english_copy_exact": [], "dimension_values_cm": {}, "generation_method": "", "status": "manual_review"},
+    {"image_no": 7, "image_type": "Ordering/Usage", "output_path": "", "canvas_px": [1600, 1600], "overlay_text": [], "english_copy_exact": [], "dimension_values_cm": {}, "generation_method": "", "status": "manual_review"}
+  ]
+}

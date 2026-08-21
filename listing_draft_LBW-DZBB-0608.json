@@ -1,0 +1,58 @@
+{
+  "verification_status": "Draft — Needs Verification",
+  "product_identity": {
+    "sku": "LBW-DZBB-0608",
+    "brand": "Pending Confirmation",
+    "product_name": "Crochet Beach Bag",
+    "marketplace": "Amazon US"
+  },
+  "confirmed_product_facts": [
+    "One size: 14.2 in H x 13.4 in W.",
+    "Designed for lightweight daily essentials including sunglasses, sunscreen, a water bottle, and a beach towel.",
+    "Supplier images visibly show a crochet-style mesh shoulder-bag silhouette."
+  ],
+  "unverified_claims": [
+    "Brand and manufacturer", "Material", "Custom name availability", "Flower accents included", "Lining", "Pockets", "Closure", "Colors", "Packaging", "Load limit", "Product ID", "Price", "Inventory", "Category"
+  ],
+  "sku": "LBW-DZBB-0608",
+  "product_identifier": "LBW-DZBB-0608",
+  "product_id_type": "EAN",
+  "brand": "",
+  "manufacturer": "",
+  "sales_form": "single",
+  "title": "Crochet Beach Bag, Lightweight Mesh Shoulder Tote, One Size, 14.2 x 13.4 in",
+  "subtitle": "Lightweight daily carry for sunglasses, sunscreen, a water bottle, and a beach towel",
+  "bullet_points": [
+    "LIGHTWEIGHT DAILY CARRY: Designed for lightweight everyday essentials, this crochet beach bag keeps sunglasses, sunscreen, a water bottle, and a beach towel together in one easy-to-carry tote for day trips, beach plans, and relaxed daily routines.",
+    "ONE-SIZE DIMENSIONS: The bag measures 14.2 inches high by 13.4 inches wide in a one-size design. Please review the dimensions before purchase to ensure the silhouette and carrying space suit your planned daily essentials and preferred packing style.",
+    "CROCHET MESH LOOK: Supplier images show a crochet-style, open-mesh shoulder-bag silhouette with a casual summer look. Material composition, lining, pocket layout, closure type, and load limit are pending supplier verification and are not claimed in this draft.",
+    "BEACH-TO-DAY USE: The supplied capacity description is intended for lightweight carry, from sunscreen and sunglasses to a water bottle and beach towel. Personalization, included flower accents, and exact color options remain pending confirmation before this listing is published.",
+    "SINGLE BAG DRAFT: This listing is prepared for one one-size crochet beach bag. Brand, manufacturer, packaging contents, product identifier, price, inventory, category, product ID, and final image approval require human confirmation before publication and customer sale."
+  ],
+  "description": "Designed for lightweight daily essentials, this one-size crochet beach bag measures 14.2 inches high by 13.4 inches wide. Supplier images show a crochet-style mesh shoulder-bag silhouette. It is described for carrying sunglasses, sunscreen, a water bottle, and a beach towel. Material, lining, pockets, closure, colors, included decorations, personalization, packaging, and load limit are pending supplier confirmation. Human review is required before publication.",
+  "product_description": "Designed for lightweight daily essentials, this one-size crochet beach bag measures 14.2 inches high by 13.4 inches wide. Supplier images show a crochet-style mesh shoulder-bag silhouette. It is described for carrying sunglasses, sunscreen, a water bottle, and a beach towel. Material, lining, pockets, closure, colors, included decorations, personalization, packaging, and load limit are pending supplier confirmation. Human review is required before publication.",
+  "standard_price": null,
+  "condition_type": "new_new",
+  "product_type": "",
+  "item_keywords": "",
+  "search_terms": "crochet beach bag mesh shoulder tote lightweight summer vacation travel",
+  "shipping_channel": "FBM",
+  "image_urls": [],
+  "image_evidence": "Supplier-provided images 1–5, reviewed 2026-08-04. They support only the visible crochet-style mesh silhouette, shoulder handles, name lettering as shown on samples, and decorative flowers as shown on some samples. They do not verify customization availability, material, included decorations, colors, lining, pockets, closure, packaging, load limit, or final image compliance.",
+  "image_plan": {
+    "main_image": "Pending verified real product image and manual Amazon main-image compliance review.",
+    "secondary_images": [
+      "Pending supplier confirmation of each feature before any claim-led image is created."
+    ]
+  },
+  "template_validation": {
+    "template_read": true,
+    "dianxiaomi_validation": "Passed 2026-08-04 with warnings: brand, manufacturer, and standard price remain blank for human completion. Validator-default quantity 100 is not a confirmed inventory figure."
+  },
+  "human_todos": [
+    "Confirm brand, manufacturer, category, product ID, standard price, inventory, and fulfillment channel.",
+    "Confirm material, custom-name availability, flower accent inclusion, lining, pockets, closure, colors, packaging, and load limit.",
+    "Provide verified real product images and complete manual image compliance review.",
+    "Do not fill, save, submit, or publish without explicit confirmation to fill SKU LBW-DZBB-0608."
+  ]
+}

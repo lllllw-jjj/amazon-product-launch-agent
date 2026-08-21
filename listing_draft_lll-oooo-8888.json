@@ -1,0 +1,73 @@
+{
+  "verification_status": "Draft — Needs Verification",
+  "product_identity": {
+    "sku": "lll-oooo-8888",
+    "brand": "Pending confirmation",
+    "product_name": "Custom Water-Resistant Polyester Bib Apron",
+    "marketplace": "Amazon US"
+  },
+  "confirmed_product_facts": [
+    "Polyester material",
+    "Approximate garment size: 74 cm long by 65 cm wide; manual measurement may vary",
+    "H-back variant: two shoulder sides, each with three metal snap buttons for adjustment",
+    "Halter variant: one side with three metal snap buttons for adjustment",
+    "Customization supports color, image or logo, text, text style, and text color",
+    "Water-resistant, oil-resistant, and stain-resistant performance stated by user",
+    "H-back color variants shown: dark coffee, khaki, light coffee, green, bright orange, navy, dark gray, and black",
+    "Care information shown: hang dry, do not bleach, machine wash at 30 C or below"
+  ],
+  "unverified_claims": [
+    "Brand name is pending confirmation",
+    "Pocket count and pocket construction are not confirmed",
+    "Exact waterproof-performance level is not confirmed; use water-resistant rather than waterproof",
+    "Iron-temperature instruction is ambiguous and omitted"
+  ],
+  "primary_keyword": "custom apron",
+  "keyword_gate": {
+    "keyword_pool_path": "keyword_pool_custom_apron_hv.json",
+    "keyword_pool_saved": true,
+    "primary_keyword_confirmed": true,
+    "keyword_allocation_completed": true
+  },
+  "pricing": {
+    "currency": "Pending",
+    "purchase_price_per_unit": null,
+    "procurement_shipping_per_unit": null,
+    "international_shipping_per_unit": null,
+    "target_profit_margin": null,
+    "amazon_referral_fee_rate": 0.15,
+    "procurement_total_per_unit": null,
+    "landed_cost_per_unit": null,
+    "recommended_selling_price": null,
+    "selling_price_range_30_to_50_margin": {"minimum": null, "maximum": null},
+    "calculation_status": "Not requested by user",
+    "excluded_costs_note": "Pricing is intentionally omitted at the user's request."
+  },
+  "title": "Custom Apron, Water-Resistant Polyester Bib Apron, H-Back or Halter",
+  "subtitle": "Personalize with your logo, photo or text, then choose an H-back or halter fit with metal snap-button shoulder adjustment.",
+  "bullet_points": [
+    "MAKE IT YOURS WITH CUSTOM DETAILS — Create a custom apron that reflects your kitchen, event, or team. Personalize the apron with a photo, logo, text, text style, text color, and your selected apron color. It is a practical choice for coordinated staff wear, cooking groups, cafés, and everyday creative use.",
+    "CHOOSE YOUR PREFERRED FIT — Select the H-back style or the halter style to suit your wearing preference. The H-back version adjusts on both shoulder sides, while the halter version adjusts on one side. Each adjustment uses three metal snap buttons, giving you simple shoulder-length options without complicated hardware for daily wear.",
+    "POLYESTER BIB COVERAGE — This polyester bib apron measures approximately 74 cm long by 65 cm wide. It is designed for adult everyday wear and provides front coverage for kitchen, café, baking, barbecue, craft, and work settings. Measurements are taken by hand, so allow for a small variation between individual pieces.",
+    "MADE FOR MESSY MOMENTS — The fabric is described as water-resistant, oil-resistant, and stain-resistant for routine kitchen and workday splashes. Choose from black, dark coffee, khaki, light coffee, green, bright orange, navy, or dark gray. Hang dry after washing, avoid bleach, and machine wash at 30 C or below in busy daily use.",
+    "A THOUGHTFUL CUSTOM GIFT OR TEAM PIECE — Add a name, message, image, or logo for cooks, bakers, grillers, baristas, restaurant teams, and event staff. Choose the H-back or halter variation before ordering so the selected strap design matches the wearer’s preferred fit and the intended setting before completing every order."
+  ],
+  "product_description": "Bring your own design to a practical custom apron. Personalize the color and add a photo, logo, or text with your preferred style and color.\n\nChoose an H-back apron with adjustment on both shoulder sides, or a halter apron with a one-side adjustment. Each uses metal snap buttons to adjust shoulder length. The polyester bib apron measures approximately 74 x 65 cm and is described as water-resistant, oil-resistant, and stain-resistant.\n\nFor kitchen work, cafés, baking, barbecue, team events, and personalized gifts. Hang dry, do not bleach, and machine wash at 30 C or below.",
+  "search_terms": "personalized apron custom logo apron photo text apron custom kitchen apron H back apron halter apron adjustable work apron water resistant apron restaurant staff apron barista apron baking apron bbq grilling apron team uniform apron",
+  "image_evidence_note": "User-provided images confirm black H-back and halter variants, visible metal snap-button shoulder adjustment, front pocket area, and H-back color images. Product images do not confirm pocket count or material performance level.",
+  "image_plan": {
+    "main_image": "Use a verified real product image on a white background; employee to review final compliance.",
+    "secondary_images": ["H-back adjustment detail", "halter adjustment detail", "color-variant chart", "customization process", "care instructions after confirmation"]
+  },
+  "template_validation": {
+    "template_read": true,
+    "dianxiaomi_validation": "Not executed; no fill authorization provided."
+  },
+  "human_todos": [
+    "Confirm brand name.",
+    "Confirm exact pocket count and construction before adding pocket claims.",
+    "Verify water, oil, and stain resistance evidence before final publication.",
+    "Manually select category, product ID, images, and final submission steps.",
+    "Confirm pricing inputs when a recommended price is required."
+  ]
+}

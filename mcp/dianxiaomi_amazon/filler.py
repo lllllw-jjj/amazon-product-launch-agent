@@ -123,8 +123,10 @@ def fill_form(attrs, no_pause=False, web_mode=False):
             no_viewport=True,
         )
         page = context.new_page()
+        # Dianxiaomi keeps long-lived network connections open. Waiting for
+        # ``networkidle`` therefore times out even after the form or login page
+        # is ready, which tears down the persistent browser context on exit.
         page.goto(DXD_URL, wait_until="domcontentloaded", timeout=30000)
-        page.wait_for_load_state("networkidle", timeout=30000)
 
         if "login" in page.url.lower() or "passport" in page.url.lower():
             print("=" * 50)
@@ -132,7 +134,6 @@ def fill_form(attrs, no_pause=False, web_mode=False):
             print("=" * 50)
             page.wait_for_url("**/web/amazon/**", timeout=300000)
             page.goto(DXD_URL, wait_until="domcontentloaded", timeout=30000)
-            page.wait_for_load_state("networkidle", timeout=30000)
 
         time.sleep(5)
         try:
@@ -618,6 +619,14 @@ def fill_form(attrs, no_pause=False, web_mode=False):
         print("=" * 50)
 
         if web_mode:
+            # Keep the visible browser session open for the employee's final
+            # review.  The caller must explicitly stop the process after the
+            # manual save/submit decision; this automation never clicks either.
+            web_pause(
+                "final_review",
+                "草稿字段已填入。请人工复核、补齐类目/产品ID/图片/价格/库存后，再决定是否手动保存或提交。",
+                timeout=3600,
+            )
             web_done()
 
         try:

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Amazon Product Launch"
-  short_description: "Research and prepare Amazon listing drafts safely."
-  default_prompt: "Use $amazon-product-launch to assess this Amazon product opportunity and prepare the next safe deliverable."

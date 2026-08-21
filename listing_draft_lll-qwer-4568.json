@@ -1,0 +1,78 @@
+{
+  "verification_status": "Draft — Needs Verification",
+  "product_identity": {
+    "sku": "lll-qwer-4568",
+    "brand": "Pending confirmation",
+    "product_name": "Personalized Wooden Couple Heart Tree Plaque",
+    "marketplace": "Amazon US"
+  },
+  "confirmed_product_facts": [
+    "Wooden heart-tree plaque with a freestanding tabletop form visible in supplier-provided product images.",
+    "Customization shown in supplier-provided images: two names on the tree trunks and one date inside the heart.",
+    "Variants confirmed from product information images: Heart Tree, Heart Tree two-piece set, and English engraving customization.",
+    "Heart Tree and English engraving customization: 15 x 15.60 x 1.50 cm; 150 g.",
+    "Heart Tree two-piece set: 17.60 x 20.30 x 1.50 cm; 150 g."
+  ],
+  "unverified_claims": [
+    "Brand",
+    "Customization character limits and supported date formats",
+    "Packaging contents",
+    "Category placement",
+    "Exact keyword demand for heart tree plaque"
+  ],
+  "primary_keyword": "heart tree plaque",
+  "keyword_gate": {
+    "keyword_pool_path": "C:/Users/Administrator/Documents/Codex/2026-07-30/111/amazon-product-launch-agent/keyword_pool_lll-qwer-4568.json",
+    "keyword_pool_saved": true,
+    "primary_keyword_confirmed": true,
+    "keyword_allocation_completed": true,
+    "quantitative_cross_validation_status": "Pending; user-selected primary keyword retained as a draft decision."
+  },
+  "pricing": {
+    "currency": "Pending confirmation",
+    "purchase_price_per_unit": null,
+    "procurement_shipping_per_unit": null,
+    "international_shipping_per_unit": null,
+    "target_profit_margin": null,
+    "amazon_referral_fee_rate": 0.15,
+    "procurement_total_per_unit": null,
+    "landed_cost_per_unit": null,
+    "recommended_selling_price": null,
+    "selling_price_range_30_to_50_margin": {
+      "minimum": null,
+      "maximum": null
+    },
+    "calculation_status": "Not calculated at user request.",
+    "excluded_costs_note": "Price and cost inputs were intentionally excluded from this draft."
+  },
+  "title": "Heart Tree Plaque, Personalized Wooden Couple Gift with Names & Date",
+  "subtitle": "A freestanding wooden keepsake with a heart-shaped tree design, customized with two names and a meaningful date for couples.",
+  "bullet_points": [
+    "Personalized Heart Tree Keepsake — Make the design yours with two names and a meaningful date engraved into the heart tree plaque. The intertwined-tree silhouette creates a personal display for celebrating a relationship, engagement, wedding, anniversary, or everyday milestone. Please review every custom detail before placing your order, since personalization is created specifically for your selection.",
+    "Made for Couple Milestones — This custom wooden couple plaque turns names and a date into a memorable keepsake for husbands, wives, partners, newlyweds, or engaged couples. Its heart-shaped tree design suits a romantic tabletop display and gives shoppers a personal option for wedding celebrations, anniversaries, birthdays, Valentine's Day, or a meaningful surprise.",
+    "Wooden Design with Confirmed Sizing — The Heart Tree and English engraving customization measure 15 x 15.60 x 1.50 cm and weigh 150 g. The Heart Tree two-piece set measures 17.60 x 20.30 x 1.50 cm and weighs 150 g. Select the available style that best fits your intended display and personalization.",
+    "Names and Date, Centered on the Story — Product images show two names placed on the tree trunks and a date inside the heart. This layout keeps the relationship details visible within the design while preserving the warm, decorative tree silhouette. Confirm spelling, capitalization, and date information carefully when submitting personalization details.",
+    "A Thoughtful Personal Gift — Choose this heart tree plaque when you want a custom couple gift that can be displayed after the occasion. The freestanding form shown in the product images works as a compact decorative keepsake for a desk, shelf, table, or other indoor display area. Packaging contents remain pending confirmation."
+  ],
+  "product_description": "Create a personalized reminder of a shared milestone with this wooden Heart Tree Plaque. The visible design combines two tree trunks into a heart-shaped silhouette and supports two names plus one meaningful date, as shown in the supplier-provided product images. Choose from the available Heart Tree, Heart Tree two-piece set, or English engraving customization styles. Verify all personalization details before ordering.",
+  "search_terms": "personalized couple gifts custom wooden plaque heart tree keepsake anniversary wedding engagement newlywed bride groom husband wife names date romantic tabletop decor valentine christmas birthday relationship milestone",
+  "image_plan": {
+    "main_image": "Use a real, verified product image on a plain white background; employee must complete final image review.",
+    "secondary_images": [
+      "Lifestyle image showing the freestanding heart-tree form on an indoor tabletop.",
+      "Personalization guide showing two name locations and one date location.",
+      "Variant and size comparison using the confirmed dimensions."
+    ],
+    "image_evidence_note": "Supplier-provided images inspected 2026-08-14; used only for visible shape, color presentation, freestanding form, and personalization placement."
+  },
+  "template_validation": {
+    "template_read": false,
+    "dianxiaomi_validation": "Not executed; no fill authorization."
+  },
+  "human_todos": [
+    "Confirm brand and category.",
+    "Confirm the maximum character count, accepted characters, and date format for customization.",
+    "Review final image compliance and packaging details manually.",
+    "Confirm pricing inputs before a selling-price calculation."
+  ]
+}

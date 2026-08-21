@@ -30,7 +30,7 @@ python mcp/dianxiaomi_amazon/mcp_server.py
 
 ## 使用流程
 
-1. 各员工在本机配置并授权 Sif MCP、卖家精灵 MCP 与本仓库的店小秘 MCP。卖家精灵只在员工明确允许且服务可用时使用。
+1. 各员工在本机配置并授权 Sif MCP、卖家精灵 MCP 与本仓库的店小秘 MCP。Sif 与卖家精灵在已配置且服务可用时默认用于交叉验证，无需逐项员工允许。
 2. 在 Codex 打开本仓库并选择 `amazon_product_launch` Agent。Agent 没有指定模型，因此沿用使用者自己的 Codex 默认模型配置。
 3. 调研阶段仅输出市场需求、趋势、关键词、竞品、价格带、痛点、机会、风险、来源与数据缺口。未明确发送“立项 SKU/产品名”前，不生成最终 Listing，也不调用填表工具。
 4. 立项后，提供真实产品、供应商和合规资料。Agent 必须先读取 `get_listing_template`，再生成 Listing JSON，并调用 `validate_listing_json` 校验。

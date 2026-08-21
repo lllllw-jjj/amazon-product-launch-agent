@@ -1,0 +1,72 @@
+{
+  "verification_status": "Draft — Needs Verification",
+  "product_identity": {
+    "sku": "LBW-DZBB-0608",
+    "brand": "Brenvik",
+    "product_name": "Crochet Beach Bag",
+    "marketplace": "Amazon US"
+  },
+  "confirmed_product_facts": [
+    "Target audience: women.",
+    "One size: 14.2 in H x 13.4 in W.",
+    "Designed for lightweight daily essentials including sunglasses, sunscreen, a water bottle, and a beach towel.",
+    "Polyester material with a crochet-style, open-mesh, unlined shoulder-bag structure.",
+    "Custom embroidered names, thread-color choices, and floral-accent choices are available."
+  ],
+  "unverified_claims": [
+    "Pockets and closure",
+    "Exact selected name, thread color, flower choice, and product color variant",
+    "Packaging contents and load limit",
+    "Product ID, price, inventory, category, and fulfillment channel"
+  ],
+  "primary_keyword": "crochet beach bag",
+  "keyword_allocation": {
+    "title": ["crochet beach bag", "for women", "open-mesh shoulder tote"],
+    "bullet_points": ["crochet shoulder bag", "lightweight beach bag", "one size beach bag", "beach bag for sunscreen and towel", "beach bag for water bottle"],
+    "description": ["crochet beach bag", "beach day bag", "vacation beach bag"],
+    "search_terms": ["crochet tote bag", "crochet shoulder bag", "beach bag women", "summer vacation", "beach day", "open mesh bag"],
+    "ppc_initial_test": ["crochet beach bag", "crochet tote bag", "crochet shoulder bag", "mesh beach bag", "mesh beach tote", "mesh beach bags", "mesh tote bag for beach", "beach tote bags for women", "beach bag crochet", "beach crochet bag", "tote beach bag", "bag for beach", "lightweight beach bag", "one size beach bag", "beach bag 14.2 x 13.4", "crochet summer bag", "crochet vacation bag", "vacation beach bag", "beach shoulder bag", "lightweight bag for beach"]
+  },
+  "sku": "LBW-DZBB-0608",
+  "product_identifier": "LBW-DZBB-0608",
+  "product_id_type": "EAN",
+  "brand": "Brenvik",
+  "manufacturer": "Brenvik",
+  "sales_form": "single",
+  "title": "Crochet Beach Bag for Women, Lightweight Open-Mesh Shoulder Tote, One Size",
+  "subtitle": "14.2 x 13.4 in for sunglasses, sunscreen, a water bottle, and a beach towel",
+  "bullet_points": [
+    "LIGHTWEIGHT BEACH CARRY: This crochet beach bag is designed for bringing lightweight daily essentials to the shore, including sunglasses, sunscreen, a water bottle, and a beach towel, while the shoulder-bag silhouette keeps your beach-day carry simple and easy to bring along.",
+    "OPEN-MESH SHOULDER STYLE: Supplier-provided images show a crochet-style, open-mesh shoulder-bag silhouette with a relaxed look for women. This beach tote shape suits day trips, vacation plans, and casual summer outings when you want your essentials together.",
+    "ONE-SIZE DIMENSIONS: Measuring 14.2 inches high by 13.4 inches wide, this one-size bag is designed for lightweight everyday essentials. Please review the stated dimensions before purchase so the bag's size and silhouette match your packing needs.",
+    "FOR WOMEN'S BEACH DAYS: Made for women, this crochet shoulder bag brings a beach-ready option to summer outings and vacation travel. Carry sunglasses, sunscreen, a water bottle, and a beach towel when planning a relaxed day by the water.",
+    "EVERYDAY ESSENTIALS SPACE: Use this lightweight beach bag for the items you reach for most, from sunglasses and sunscreen to a water bottle and beach towel. Its one-size format offers a simple option for beach plans, travel, and daily routines."
+  ],
+  "description": "Bring a personal touch to beach days with this Brenvik crochet beach bag for women. Made of polyester in a crochet-style, open-mesh, unlined design, this one-size shoulder bag measures 14.2 inches high by 13.4 inches wide. Customize it with an embroidered name, your chosen thread color, and floral accent options. Designed for lightweight daily essentials, it can carry sunglasses, sunscreen, a water bottle, and a beach towel for beach days, summer outings, and vacation travel. Please review the stated dimensions before purchase.",
+  "product_description": "Bring a personal touch to beach days with this Brenvik crochet beach bag for women. Made of polyester in a crochet-style, open-mesh, unlined design, this one-size shoulder bag measures 14.2 inches high by 13.4 inches wide. Customize it with an embroidered name, your chosen thread color, and floral accent options. Designed for lightweight daily essentials, it can carry sunglasses, sunscreen, a water bottle, and a beach towel for beach days, summer outings, and vacation travel. Please review the stated dimensions before purchase.",
+  "standard_price": null,
+  "condition_type": "new_new",
+  "product_type": "",
+  "item_keywords": "",
+  "search_terms": "crochet tote bag crochet shoulder bag beach bag women summer vacation beach day open mesh bag",
+  "shipping_channel": "",
+  "image_urls": [],
+  "image_evidence": "Supplier-provided images reviewed 2026-08-04. Together with user-confirmed facts, they support the visible crochet-style, open-mesh shoulder-bag structure, polyester material, unlined design, customization availability, thread-color choices, and floral-accent choices. Exact selected name, thread color, flower choice, and product color must match the ordered variant. Pockets, closure, packaging, load limit, and Amazon main-image compliance remain unverified.",
+  "image_plan": {
+    "main_image": "Pending verified real product image and manual Amazon main-image compliance review.",
+    "secondary_images": [
+      "Use only verified product facts and real product assets after human review."
+    ]
+  },
+  "template_validation": {
+    "template_read": true,
+    "template_source": "Dianxiaomi get_listing_template retrieved 2026-08-04",
+    "dianxiaomi_validation": "Passed 2026-08-04: no errors. Warnings: brand, manufacturer, and standard_price are blank for human completion. Validator defaulted shipping_channel to FBM and quantity to 100; neither is a confirmed business setting."
+  },
+  "human_todos": [
+    "Confirm brand, manufacturer, category, product ID, price, inventory, and fulfillment channel.",
+    "Confirm the exact selected name, thread color, floral accent, product color, pockets, closure, packaging, and load limit before adding variant-specific claims.",
+    "Provide verified real product images and complete the manual Amazon main-image compliance review.",
+    "Do not fill, save, submit, or publish without explicit confirmation to fill SKU LBW-DZBB-0608."
+  ]
+}
